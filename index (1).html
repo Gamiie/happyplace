@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>The Little Happy Place</title>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#fdf6ee"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Happy Place"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEq0lEQVR4nO3d3W0bMRBF4XFguIe04BKcOlJl6rA7SFpIDfFTHhYQFpLvSlpxZy7J873lBxA1PCFXflCe/r3/DuAr36oXAF/EAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQnnNe5uXtdf3Lz48/Oa+LR2ScHGdlfPk7MHR4HKoD+vB37LWyXcDL2yv3yw5pdzQPpJ3JvKOJoyfJdzRxdOPqHd38FZM+yjb399f79l/4/vNHzkrCbDENPR39VZMbRd/7JHV1D5Qj9iZ/MVfPhuZPpofHEeJd3f5Odm/DpccrKVzMmHHErk9fDbfh0r0b47CYYeO416Gbsbi9D5/FNLyjb2EXR8JOrG3vitViFg/e0Xfx+iibvBnbr2i1mJPLDo77CanLyZG/E2fW/2qtFlPI4uQo34z1GqwWU6v+5DAZhKHy86P45KCMDeXDqYyj/M37qx1RWRyUcaPCQdXEQRl3qRqXxacVeCqIg2Njh5KhZcdBGbvlj45rBVJqHBwbD0oeYF4clNFE5hi5ViARB6SkOLhTGkobJicHJOKAlBEHd0pzOSPl5IBEHJCIA9LhcfDAcZCEwXJyQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSIfHUf49AqNKGCwnByTigEQckDLi4LGjuZyRcnJAIg5ISXFwszSUNkxODkjEASkvDm6WJjLHmHpy0MeDkgfItQIpOw4Oj93yR1dwctDHDiVD41qBVBMHh8ddqsZVdnLQx40KB1V5rdDHVbUjKn7moI8N5cOpfyAtH4Enh7HUxxEeg7BiMpD6/wBwjW96McliYXFynFiNJp/b2/c6OU5mO0Lcslh4nRwnnsM6iO2bNT051kY9RWybODE9Odb8hziqDuKIEfvo4h31EUd0Ms0b9fJeuoljGL2UEX3F0dFYlb7eQk9xRG/DPdPd4juLIzoc8aLHZfcXR3Q46O4WvOgyjuhq3B0t9UyvcUTPQ+9Fx3FED334r3BD33GE9/Sd13aL7uMI1z3wXNVdRogj/HbCbT37DBKHlTHKiJHiMNkSk2U0MU4cYbAx5Qtoa6g4YrjtqTVaHFHXx3hdDhhHVOzTeGXEqHFE7m4NWUYMHEdk7dmoZcTYccTxOzdwGTF8HHHk/o1dRswQx0GGLyMmiaP5Rs5QRkwSR0yznW3NEke062OeziaKI1rs6zxlxGxxxGO7O1UZkf8VDC9vr+tffn78yXz1kx1f6zBbGZF8cpyV8eXv5Lh3pycsIzLjUB349zFnGZEWx3YBzn1MW0ZEPFcvwFp+GSbPZIvpPq2csToYfJ7JFrPHEbqP5G7cnsmCOBaXHZiUccufHicpju27s/ZmXaxrsLprCuWdHKoAhzIWSxOUcZJ6rVx24FPGgjLWsj/KutWADTyQWvB8JiMOF4bPZMRhxO2ZjB+fe7F6JuPkgEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5I/wEE1Tt490EUlgAAAABJRU5ErkJggg=="><link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEq0lEQVR4nO3d3W0bMRBF4XFguIe04BKcOlJl6rA7SFpIDfFTHhYQFpLvSlpxZy7J873lBxA1PCFXflCe/r3/DuAr36oXAF/EAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQnnNe5uXtdf3Lz48/Oa+LR2ScHGdlfPk7MHR4HKoD+vB37LWyXcDL2yv3yw5pdzQPpJ3JvKOJoyfJdzRxdOPqHd38FZM+yjb399f79l/4/vNHzkrCbDENPR39VZMbRd/7JHV1D5Qj9iZ/MVfPhuZPpofHEeJd3f5Odm/DpccrKVzMmHHErk9fDbfh0r0b47CYYeO416Gbsbi9D5/FNLyjb2EXR8JOrG3vitViFg/e0Xfx+iibvBnbr2i1mJPLDo77CanLyZG/E2fW/2qtFlPI4uQo34z1GqwWU6v+5DAZhKHy86P45KCMDeXDqYyj/M37qx1RWRyUcaPCQdXEQRl3qRqXxacVeCqIg2Njh5KhZcdBGbvlj45rBVJqHBwbD0oeYF4clNFE5hi5ViARB6SkOLhTGkobJicHJOKAlBEHd0pzOSPl5IBEHJCIA9LhcfDAcZCEwXJyQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSIfHUf49AqNKGCwnByTigEQckDLi4LGjuZyRcnJAIg5ISXFwszSUNkxODkjEASkvDm6WJjLHmHpy0MeDkgfItQIpOw4Oj93yR1dwctDHDiVD41qBVBMHh8ddqsZVdnLQx40KB1V5rdDHVbUjKn7moI8N5cOpfyAtH4Enh7HUxxEeg7BiMpD6/wBwjW96McliYXFynFiNJp/b2/c6OU5mO0Lcslh4nRwnnsM6iO2bNT051kY9RWybODE9Odb8hziqDuKIEfvo4h31EUd0Ms0b9fJeuoljGL2UEX3F0dFYlb7eQk9xRG/DPdPd4juLIzoc8aLHZfcXR3Q46O4WvOgyjuhq3B0t9UyvcUTPQ+9Fx3FED334r3BD33GE9/Sd13aL7uMI1z3wXNVdRogj/HbCbT37DBKHlTHKiJHiMNkSk2U0MU4cYbAx5Qtoa6g4YrjtqTVaHFHXx3hdDhhHVOzTeGXEqHFE7m4NWUYMHEdk7dmoZcTYccTxOzdwGTF8HHHk/o1dRswQx0GGLyMmiaP5Rs5QRkwSR0yznW3NEke062OeziaKI1rs6zxlxGxxxGO7O1UZkf8VDC9vr+tffn78yXz1kx1f6zBbGZF8cpyV8eXv5Lh3pycsIzLjUB349zFnGZEWx3YBzn1MW0ZEPFcvwFp+GSbPZIvpPq2csToYfJ7JFrPHEbqP5G7cnsmCOBaXHZiUccufHicpju27s/ZmXaxrsLprCuWdHKoAhzIWSxOUcZJ6rVx24FPGgjLWsj/KutWADTyQWvB8JiMOF4bPZMRhxO2ZjB+fe7F6JuPkgEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5I/wEE1Tt490EUlgAAAABJRU5ErkJggg=="><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;700&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf6ee;--card:#fff;--tx:#4a3b52;--pk:#f9c5d5;--lv:#d9ccf5;--bl:#c9e4f7;--mt:#cfe8d5;--ac:#e0709a;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a2236;--card:#3a2f48;--tx:#f7ebf3;--pk:#7a4560;--lv:#54447a;--bl:#3d5a75;--mt:#3f6150;--ac:#ff9cc0}}
+:root[data-theme="dark"]{--bg:#2a2236;--card:#3a2f48;--tx:#f7ebf3;--pk:#7a4560;--lv:#54447a;--bl:#3d5a75;--mt:#3f6150;--ac:#ff9cc0}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Baloo Bhaijaan 2',Tahoma,sans-serif;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+#app{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:2.1rem;margin:.2em 0;text-align:center}h2{text-align:center}
+.sub{text-align:center;opacity:.8;direction:ltr}
+.card{background:var(--card);border-radius:24px;padding:18px;box-shadow:0 6px 18px #0002;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tile{border:0;border-radius:22px;padding:16px 8px;font:inherit;color:var(--tx);cursor:pointer;text-align:center;transition:.2s;position:relative}
+.tile:hover:not(:disabled){transform:translateY(-4px) rotate(-1deg)}
+.tile .i{font-size:2.2rem;display:block}.tile small{display:block;opacity:.75}
+.tile:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.5)}
+.btn{border:0;border-radius:999px;padding:10px 20px;font:inherit;font-weight:700;background:var(--ac);color:#fff;cursor:pointer;margin:4px}
+.btn.alt{background:var(--lv);color:var(--tx)}
+.top{display:flex;justify-content:space-between;align-items:center}
+.bar{height:12px;border-radius:9px;background:var(--lv);overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);transition:width .6s}
+.msg{background:var(--pk);border-radius:18px;padding:12px;text-align:center;margin:10px 0;min-height:2.4em}
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%) translateY(150%);background:var(--ac);color:#fff;padding:12px 20px;border-radius:20px;transition:.4s;z-index:20;max-width:90%;text-align:center}
+#toast.on{transform:translateX(-50%) translateY(0)}
+input,select{font:inherit;padding:10px;border-radius:14px;border:2px solid var(--lv);width:100%;background:var(--bg);color:var(--tx);margin:4px 0 10px}
+label{font-weight:700}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mc{aspect-ratio:1;border:0;border-radius:16px;font-size:2rem;background:var(--lv);cursor:pointer}.mc.up{background:var(--card)}.mc.ok{background:var(--mt)}
+.fl{position:fixed;font-size:1.6rem;pointer-events:none;animation:up 2.4s forwards;z-index:15}
+@keyframes up{to{transform:translateY(-70vh) rotate(20deg);opacity:0}}
+.bob{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+.cert{border:4px double var(--ac);text-align:center;background:linear-gradient(var(--card),var(--pk))}
+.jar{font-size:7rem;cursor:pointer;text-align:center;display:block;margin:auto;background:none;border:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.st{position:absolute;top:-40px;font-size:2rem;background:none;border:0;cursor:pointer;animation:fall 3s linear forwards}@keyframes fall{to{top:320px}}@keyframes pop{from{transform:scale(.6);opacity:0}}#app{position:relative;z-index:1}.rainbg{position:fixed;inset:0;pointer-events:none;z-index:0}.drop{position:absolute;top:-20px;width:2px;height:18px;background:#7fb0d8;opacity:.6;animation:dr 1s linear infinite}@keyframes dr{to{transform:translateY(110vh)}}.breathe{font-size:4rem;animation:br 8s ease-in-out infinite}@keyframes br{50%{transform:scale(1.6)}}.house{position:relative;height:300px;border-radius:26px;overflow:hidden;box-shadow:0 6px 18px #0002;margin:10px 0;cursor:pointer}.house::after{content:'';position:absolute;left:0;right:0;bottom:0;height:78px;background:linear-gradient(#e7c9a5,#d9b48a);z-index:0}.dec{position:absolute;top:14px;left:0;right:0;display:flex;justify-content:space-around;font-size:3rem;pointer-events:none}.bedbig{position:absolute;right:6%;bottom:70px;font-size:5rem;z-index:1}.bb{position:absolute;bottom:10px;width:120px;transform:translateX(-50%);transition:left 1.2s ease-in-out;z-index:2}.bb svg{width:120px;height:auto;display:block}.legs{display:flex;justify-content:center;gap:16px;margin-top:-8px}.legs i{width:22px;height:14px;border-radius:10px 10px 6px 6px;background:#ff9bbd}.walk .legs i:nth-child(odd){animation:stp .25s infinite alternate}.walk .legs i:nth-child(even){animation:stp .25s infinite alternate-reverse}@keyframes stp{to{transform:translateY(-9px)}}.items{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0;min-height:60px}.it{font-size:2.4rem;background:var(--card);border:0;border-radius:18px;padding:8px 14px;touch-action:none;cursor:grab;box-shadow:0 3px 8px #0002}.drag{position:fixed;font-size:2.6rem;pointer-events:none;z-index:30;background:none;border:0}.road{position:relative;height:320px;border-radius:20px;background:#555;overflow:hidden;margin:8px 0;border-inline:6px dashed #fff8}.road i{position:absolute;font-style:normal;font-size:2.4rem;width:28%;text-align:center}.jig{animation:jig .5s}@keyframes jig{25%{transform:translateX(-50%) rotate(-9deg)}75%{transform:translateX(-50%) rotate(9deg)}}.lt{position:fixed;inset:0;z-index:12;overflow:auto;background:linear-gradient(#fff8ec,#fdeaf0);color:#4a3b52;direction:rtl;padding:calc(36px + env(safe-area-inset-top,0px)) 22px 60px;font-family:'Aref Ruqaa',Tahoma,serif;text-align:right}.lt .in{max-width:560px;margin:auto;font-size:1.3rem;line-height:2.3}.lt p{margin:0 0 1.1em;animation:rv 2s ease both}@keyframes rv{from{opacity:0;transform:translateY(12px)}}.hh{position:fixed;bottom:-30px;font-size:1.6rem;animation:fh 9s linear infinite;opacity:.45;pointer-events:none}@keyframes fh{to{transform:translateY(-110vh) rotate(20deg)}}.fin{background:linear-gradient(#ffe6a8,#ffc2d6)!important;color:#4a3b52!important;animation:glow 2.4s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 22px #ff8fb5}}.hw{font-family:'Aref Ruqaa',cursive}
+.bb2{position:absolute;bottom:10px;width:170px;transform:translateX(-50%);transition:left 1.2s ease-in-out;z-index:2;cursor:pointer}.bb2 svg{width:170px;height:auto;display:block}.acc{position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:2.2rem;pointer-events:none;z-index:3}.foam{position:absolute;font-size:1.5rem;pointer-events:none;z-index:4;animation:pop .3s}.wd{position:absolute;z-index:5;pointer-events:none;animation:dr2 .7s linear forwards}@keyframes dr2{to{transform:translateY(90px);opacity:0}}.fly{position:absolute;z-index:6;font-size:2.4rem;pointer-events:none;transition:transform .3s}@keyframes bnc{50%{transform:translateY(-90px)}}@keyframes flo{to{transform:translateY(-280px)}}@keyframes upb{to{transform:translateY(-360px)}}.sw{width:34px;height:34px;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 2px var(--lv);cursor:pointer;margin:4px;padding:0}.ac{font-size:1.6rem;background:var(--card);border:0;border-radius:14px;padding:4px 10px;cursor:pointer;margin:3px}
+</style></head><body><div id="app"></div><div id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),R=a=>a[Math.floor(Math.random()*a.length)];
+let S={baby:null,ex:{},n:0,lastMsg:{}};
+try{const x=JSON.parse(localStorage.getItem('lhp')||'null');if(x)S=Object.assign(S,x)}catch(e){}
+const save=()=>{try{localStorage.setItem('lhp',JSON.stringify(S))}catch(e){}};
+let view='home',mem=null,note='',hug=false;
+function toast(t){snd(880,.2);const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),3200)}
+function burst(c='❤️'){chime();for(let i=0;i<14;i++){const f=document.createElement('div');f.className='fl';f.textContent=R([c,'⭐','✨','💗']);f.style.left=Math.random()*90+'vw';f.style.top=(60+Math.random()*30)+'vh';document.body.appendChild(f);setTimeout(()=>f.remove(),2500)}}
+// pick a message without repeating the last one for that key
+function pick(k,a){let m;do{m=R(a)}while(m===S.lastMsg[k]&&a.length>1);S.lastMsg[k]=m;return m}
+const SEC=[['play','Play & Forget','🎮','bl'],['story','A Little Story','📖','lv'],['alone','You’re Not Alone','🫂','pk'],['chal','Tiny Challenges','⭐','mt'],['baby','Treat Your Baby Self','👶','pk'],['letters','Letters From Gamilla','💌','lv'],['silly','The Silly Zone','🤡','bl'],['surprise','Daily Surprise','🎁','mt'],['jar','Jar of Happiness','✨','pk'],['rain','Rainy Day Mode','🌧️','bl'],['hugs','Virtual Hug','🤍','lv'],['wall','Good Things Wall','🌷','mt']];
+const BUILT=['play','alone','baby','jar','silly','letters','surprise','wall','rain','hugs','chal'];
+const NEED={jar:3,silly:4,letters:5,surprise:6,wall:7,rain:8,hugs:9,chal:4};const unlocked=id=>['play','alone','baby'].includes(id)||count()>=(NEED[id]||99);
+const count=()=>SEC.filter(s=>S.ex[s[0]]).length;
+function go(v){const was=Object.keys(S.ex).length;view=v;note='';if(BUILT.includes(v)){S.ex[v]=1;}
+ if(v==='play')mem=null;save();render();window.scrollTo(0,0);
+ if(v==='jar'&&was<Object.keys(S.ex).length&&false){}}
+function home(){
+ const n=count();const pj=unlocked('jar')&&!S.ex.jar;
+ return `<h1>The Little Happy Place ❤️</h1><p class="sub">A tiny world made to make your days a little lighter.</p>
+ <div class="card msg" style="direction:rtl">Hey, you! ❤️<br>I made this little place just for you.<br>You don’t have to do anything, explain anything, or pretend to be okay.<br>Just explore, play, and take whatever happiness you can find here.</div>
+ ${pj?'<div class="msg">Wait! There’s something new for you! ✨ جرة السعادة اتفتحت</div>':''}
+ <div class="card"><div class="bar"><i style="width:${n/12*100}%"></i></div><p style="text-align:center;margin:6px 0 0;direction:ltr">${n} out of 12 little worlds discovered ✨</p></div>
+ <div class="grid">${SEC.map(([id,t,i,c])=>{const ok=BUILT.includes(id)&&unlocked(id);return `<button class="tile" style="background:var(--${c})" ${ok?`onclick="go('${id}')"`:'disabled'}><span class="i">${ok?i:'🔒'}</span>${t}<small>${ok?(S.ex[id]?'اتزارت ✓':'جديد!'):(BUILT.includes(id)?'استكشف الباقي الأول':'قريبًا…')}</small></button>`}).join('')}
+ <button class="tile" style="background:var(--lv)" disabled><span class="i">🔐</span>The Secrets I Kept for You<small>بعد ما تكتشف كل حاجة ❤️</small></button></div>`}
+const ALONE=['مش لازم تكون كويس طول الوقت. You are allowed to have difficult days.','Even when you don’t feel strong, you’re still doing your best.','مش لازم تواجه كل حاجة لوحدك، وفي حد دايمًا بيتمنالك الخير.','You matter, even on the days when you feel like you don’t.','النهارده مسموحلك تعمل أقل حاجة وتبقى راضي عن نفسك.'];
+const HUG=['الحضن ده ليك، من جميلة ❤️','Sending you the biggest invisible hug 🫂','تعالى هنا، حضن كبير وخلاص 😂❤️','You’re not alone, okay? جميلة معاك بقلبها.'];
+function alone(){return `<h2>You’re Not Alone 🫂</h2><div class="card msg" style="font-size:1.2rem">${note||pick('alone',ALONE)}</div>
+ <div style="text-align:center"><button class="btn alt" onclick="note=pick('alone',ALONE);render()">رسالة تانية</button>
+ <button class="btn" onclick="hug=true;note=pick('hug',HUG);burst('🤍');render();setTimeout(()=>{hug=false;render()},1800)">I Need a Hug 🤍</button></div>
+ ${hug?'<div class="bob" style="font-size:6rem;text-align:center">🫂</div>':''}`}
+const JAR=['You are doing better than you think.','You deserve a peaceful day.','أنا فخورة إنك لسه بتحاول.','Something good might be closer than you think.','Rest is productive too.','جميلة بتقولك: شطور، كمل براحتك ❤️','حتى الأيام التقيلة دي هتعدي، واحدة واحدة.'];
+function jar(){return `<h2>A Jar of Happiness ✨</h2><button class="jar bob" onclick="note=pick('jar',JAR);burst('✨');render()">🫙</button>
+ <div class="card msg">${note||'دوس على الجرة وخد ورقة 💌'}</div>`}
+// ---- memory game
+const EM=['🧸','🌷','⭐','🍓','☁️','🦋','🍰','🌙'];
+function play(){
+ if(!mem)return `<h2>Play & Forget 🎮</h2><div class="card"><h3>Memory Cards 🃏</h3><p>اقلب كارتين وحاول تلاقي الزوج المتشابه. مفيش وقت ولا ضغط، العب براحتك.</p><button class="btn" onclick="startMem()">Start</button></div>
+ <div class="card"><p>🔒 ألعاب جديدة هتظهر قريب ✨</p></div>`;
+ if(mem.done)return `<h2>Memory Cards 🃏</h2><div class="card msg">خلصتها في ${mem.moves} حركة! ${R(['شطور يا ولا 😂❤️','Look at you winning!','Gamilla is proud of you! 🥹'])}</div><div style="text-align:center"><button class="btn" onclick="startMem()">Play again</button></div>`;
+ return `<h2>Memory Cards 🃏</h2><p class="sub">Moves: ${mem.moves}</p><div class="mem">${mem.c.map((e,i)=>`<button class="mc ${mem.f.includes(i)||mem.m.includes(i)?'up':''} ${mem.m.includes(i)?'ok':''}" onclick="flip(${i})">${mem.f.includes(i)||mem.m.includes(i)?e:'?'}</button>`).join('')}</div>`}
+function startMem(){mem={c:[...EM,...EM].sort(()=>Math.random()-.5),f:[],m:[],moves:0,done:false,lock:false};render()}
+function flip(i){if(mem.lock||mem.f.includes(i)||mem.m.includes(i))return;mem.f.push(i);
+ if(mem.f.length===2){mem.moves++;const[a,b]=mem.f;if(mem.c[a]===mem.c[b]){mem.m.push(a,b);mem.f=[];if(mem.m.length===16){mem.done=true;burst('⭐')}}else{mem.lock=true;render();setTimeout(()=>{mem.f=[];mem.lock=false;render()},800);return}}render()}
+// ---- baby
+const ACT={
+feed:{l:'🍼 Feed',u:0,mood:'eat',d:{h:25,p:8,e:0},m:['بالهنا والشفا يا {n} ❤️','Yaaay! {k} is happy! 🥹','بالهنا والشفا يا {k}. وانت كلت ولا لسه؟ 😂','شطور يا بابا البيبي 😂']},
+water:{l:'💧 Water',u:0,mood:'eat',d:{h:8,p:8,e:3},m:['{k} شرب ميته وفرحان 💧','خد بالك من نفسك زي ما بتاخد بالك منه.','Hydration level: excellent! Don’t forget yours too 😂']},
+play:{l:'🧸 Play',u:0,mood:'laugh',d:{h:-5,p:25,e:-8},m:['{k} is having so much fun!','Look who’s smiling! You made someone’s day better.','هو البيبي محظوظ بيك ولا إيه؟','Your baby is having the best time with you!']},
+hug:{l:'🤗 Hug',u:4,mood:'laugh',d:{h:0,p:20,e:0},m:['مين البيبي الحلو ده؟ ❤️','جميلة بتقولك: الحضن ده ليك إنت كمان بالمناسبة.','Just a little reminder that you deserve care too.']},
+bath:{l:'🛁 Bath',u:6,mood:'laugh',d:{h:0,p:15,e:-5},m:['فقاقيع! {k} نضيف وريحته حلوة 🫧','Splash splash! 😂','طب ما تهتم بنفسك إنت كمان يا سيدي 😂❤️']},
+story:{l:'📖 Story',u:9,mood:'calm',d:{h:0,p:12,e:5},m:['{k} سمع الحدوتة وعينيه بتتقفل… 🥹','Once upon a time… {k} was very loved ❤️']},
+sleep:{l:'🌙 Sleep',u:9,mood:'sleep',d:{h:0,p:5,e:45},m:['تصبح على خير يا {k} 🥹','جميلة بتقولك: تصبحوا على خير إنتوا الاتنين، متنساش ترتاح إنت كمان.']}};
+const clamp=v=>Math.max(0,Math.min(100,v));
+function face(mood,look){const g=look==='girl';const eyes=mood==='sleep'?'<path d="M72 98q10 8 20 0M108 98q10 8 20 0" stroke="#4a3b52" stroke-width="4" fill="none" stroke-linecap="round"/>':mood==='laugh'?'<path d="M72 100q10-12 20 0M108 100q10-12 20 0" stroke="#4a3b52" stroke-width="4" fill="none" stroke-linecap="round"/>':'<circle cx="82" cy="98" r="7" fill="#4a3b52"/><circle cx="118" cy="98" r="7" fill="#4a3b52"/><circle cx="84" cy="95" r="2.5" fill="#fff"/><circle cx="120" cy="95" r="2.5" fill="#fff"/>';
+ const mouth={eat:'<ellipse cx="100" cy="128" rx="9" ry="11" fill="#c0476b"/>',laugh:'<path d="M82 120q18 28 36 0z" fill="#c0476b"/>',sleep:'<path d="M92 128q8 5 16 0" stroke="#4a3b52" stroke-width="3" fill="none"/>',calm:'<path d="M88 124q12 10 24 0" stroke="#4a3b52" stroke-width="3" fill="none" stroke-linecap="round"/>',happy:'<path d="M86 122q14 14 28 0" stroke="#4a3b52" stroke-width="3.5" fill="none" stroke-linecap="round"/>'}[mood]||'';
+ return `<svg viewBox="0 0 200 200" width="200" height="200" class="bob" role="img" aria-label="baby"><ellipse cx="100" cy="185" rx="60" ry="12" fill="#0001"/><rect x="60" y="150" width="80" height="40" rx="20" fill="${g?'#f9a8c8':'#a8d4f5'}"/><circle cx="100" cy="100" r="62" fill="#ffe0cc"/><circle cx="38" cy="102" r="12" fill="#ffe0cc"/><circle cx="162" cy="102" r="12" fill="#ffe0cc"/><path d="M92 40q8-22 22-8q-10 0-12 12z" fill="#7a5a48"/>${g?'<path d="M128 48l16-10v22zM128 48l-16-10v22z" fill="#ff7aa8"/>':''}<circle cx="68" cy="118" r="9" fill="#ffb3c1" opacity=".7"/><circle cx="132" cy="118" r="9" fill="#ffb3c1" opacity=".7"/>${eyes}${mouth}${mood==='sleep'?'<text x="150" y="50" font-size="26">💤</text>':''}</svg>`}
+let bmood='happy',bmsg='';
+function baby(){const b=S.baby;
+ if(!b)return setup();if(b.cert)return certView();
+ const k=b.nick||b.name,t=new Date(),bd=b.bday?b.bday.slice(5):'';
+ const isBd=bd===String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+ const bars=[['h','شبعان 🍼'],['p','سعيد 😊'],['e','طاقة ⚡']].map(([x,l])=>`<div style="flex:1;min-width:90px"><small>${l}</small><div class="bar"><i style="width:${b.st[x]}%"></i></div></div>`).join('');
+ const acts=Object.entries(ACT).map(([id,a])=>{const ok=S.n>=a.u;return `<button class="tile" style="background:var(--${ok?'bl':'lv'});padding:12px 4px" ${ok?`onclick="act('${id}')"`:'disabled'}>${ok?a.l:'🔒 قريبًا'}</button>`}).join('');
+ return `<h2>Treat Your Baby Self 👶</h2>${isBd?`<div class="card cert"><div style="font-size:2.5rem">🎂🎈🎉</div><b>عيد ميلاد سعيد يا ${k}!</b><br>جميلة بتقولك: كل سنة وإنتوا طيبين، وجبتلكم هدية صغيرة 🎁 (القبعة الاحتفالية 🥳)</div>`:''}
+ <div class="card" style="text-align:center"><b>${b.name}</b> «${k}» ${b.asleep?'😴':''}<div>${face2(b.asleep?'sleep':bmood,b.look)}${isBd?'<div style="font-size:2rem;margin-top:-190px;height:190px;pointer-events:none">🥳</div>':''}</div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap">${bars}</div></div>
+ <div class="msg">${bmsg||`أهلاً بيك! ${k} مستنيك 🥹`}</div>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))">${b.asleep?`<button class="tile" style="background:var(--mt)" onclick="wake()">☀️ Wake up</button>`:acts}</div>
+ <div style="text-align:center"><button class="btn alt" onclick="S.baby.cert=1;render()">📜 شهادة الميلاد</button><button class="btn alt" onclick="if(confirm('تعدلي بيانات البيبي؟')){S.baby.edit=1;render()}">⚙️ تعديل</button></div>
+ <p class="sub" style="font-size:.85rem">البيبي عمره ما بيتعب ولا بيزعل لو غبتي. هو مستنيك بابتسامة دايمًا ❤️</p>`}
+function act(id){const a=ACT[id],b=S.baby;S.n++;for(const x in a.d)b.st[x]=clamp(b.st[x]+a.d[x]);
+ bmood=a.mood;if(id==='sleep')b.asleep=1;
+ bmsg=pick('b'+id,a.m).replace(/\{n\}/g,b.name).replace(/\{k\}/g,b.nick||b.name);
+ if(Math.random()<.3)bmsg+=' — '+R(['Gamilla is proud of you!','جميلة فخورة بيك حتى لو مش واخد بالك من نفسك.','Don’t forget to take care of yourself too.']);
+ burst(id==='play'?'🧸':'❤️');babySound(id);
+ const un=Object.entries(ACT).find(([i,x])=>x.u===S.n);if(un)setTimeout(()=>{toast('Wait! There’s something new for you! ✨ '+un[1].l);},600);
+ save();render()}
+function wake(){S.baby.asleep=0;bmood='happy';bmsg='صباح الخير يا '+(S.baby.nick||S.baby.name)+'! ☀️';save();render()}
+function setup(){return `<h2>Welcome to your baby’s little world! ❤️</h2><p class="sub">Before we start, let’s give your little one an identity.</p>
+ <div class="card"><div style="text-align:center">${face('happy','girl')}</div>
+ <label>اسم البيبي</label><input id="fn" maxlength="20"><label>اللقب (Lulu, Bebo, Toto…)</label><input id="fk" maxlength="15">
+ <label>عيد الميلاد 🎂</label><input id="fb" type="date"><label>شكل البيبي</label>
+ <select id="fl"><option value="boy">Baby boy 💙</option><option value="girl">Baby girl 💗</option><option value="s">Surprise me ✨</option></select>
+ <div style="text-align:center"><button class="btn" onclick="born()">اعمل شهادة الميلاد 📜</button></div></div>`}
+function born(){const n=$('#fn').value.trim();if(!n){toast('اكتب اسم البيبي الأول 🥹');return}
+ let l=$('#fl').value;if(l==='s')l=R(['boy','girl']);
+ const old=S.baby||{};S.baby={name:n,nick:$('#fk').value.trim(),bday:$('#fb').value,look:l,st:old.st||{h:60,p:60,e:70},cert:1,edit:0};save();burst();render()}
+function certView(){const b=S.baby;return `<div class="card cert"><div style="font-size:2rem">📜 شهادة ميلاد 📜</div>${face('happy',b.look)}
+ <h2 style="margin:0">${b.name}</h2><p>اللقب: <b>${b.nick||'—'}</b><br>تاريخ الميلاد: <b>${b.bday||'سر صغير 🤫'}</b><br>الشكل: ${b.look==='girl'?'💗':'💙'}</p>
+ <p>Someone very special has just arrived! 🥹❤️</p><button class="btn" onclick="S.baby.cert=0;save();render()">Let’s take care of our baby!</button></div>`}
+// ===== sound =====
+let mute=false;try{mute=localStorage.getItem('lhpm')==='1'}catch(e){}
+let AC;function snd(f=660,d=.15){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.07,AC.currentTime);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+function chime(){R([[660,880,1100],[523,659,784,1047],[880,740,990]]).forEach((f,i)=>tn(f,.25,R(['sine','triangle']),i*.11))}
+document.addEventListener('click',e=>{if(e.target.closest('button'))tn(R([520,610,700,780]),.07,R(['sine','triangle']))});
+function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></div>`}
+// ===== more messages =====
+const RL=['جميلة بتقولك: ابتسم كده، أيوه إنت بالذات! 😂','Just a reminder: you’re someone’s favorite human ❤️','خد بالك من نفسك، عشان إنت مش أي حد.','النهارده مسموحلك تعمل أقل حاجة وتبقى راضي عن نفسك.','You deserve good things, even on ordinary days.','متنساش إنك بني آدم مش ماكينة إنجازات.','Sending you a little invisible hug 🫂','معلش يا نجم، الدنيا مش مستاهلة كل التفكير ده.','افتكر إنك عديت أيام كنت فاكر إنك مش هتعرف تعديها.','Your only task right now is to be kind to yourself.','جميلة بتراقب مستوى الشطارة من بعيد، والتقييم ممتاز 😂','افتكر تاكل حاجة حلوة، دي تعليمات رسمية.','You are allowed to rest without feeling guilty.','لو محدش قالك النهارده: أتمنى يومك يبقى حلو ❤️'];
+ALONE.push('مش لازم تثبت لحد إنك قوي. إنت مش في امتحان.','فيه حد هنا بيتمنالك الخير بجد، وبيفرح لما يومك يبقى حلو.','حتى لو مش عايز تتكلم، عادي جدًا. مش كل اهتمام لازم يبقى كلام.','Take your time. You’re doing better than you think.');
+JAR.push('متقارنش بدايتك بنهاية حد تاني.','Your future self will be proud you didn’t give up today.','إنت تستاهل أيام هادية وضحكة من قلبك.','One bad day doesn’t make you a failure.');
+const SUR=['جميلة بتقولك: ابتسم كده، أيوه إنت بالذات! 😂','Congratulations! You survived another episode of being a human 🎉','تحدي صغير: اشرب كوباية مية دلوقتي 💧','هديتك النهارده: 🧸 خدها، دي بتاعتك','إنت مش لازم تكون كويس طول الوقت ❤️','Breaking News 🚨 تم رصد شخص جميل بيتعب نفسه زيادة. العلاج: شوكولاتة.','أنا فخورة إنك لسه بتحاول.','جائزتك النهارده: ريّح دماغك 15 دقيقة 🌷','Just a reminder: you’re someone’s favorite human ❤️','هدية: ضحكة مجانية 😂😂😂'];
+const SIL=['Would you rather fight one giant chicken or 100 tiny ducks? 🐔🦆','تفضل تاكل بيتزا كل يوم ولا شوكولاتة كل يوم؟ 🍕🍫','Would you rather walk like a penguin all day or talk like a robot? 🐧🤖','تفضل تنام 3 ساعات وتبقى فايق ولا 12 ساعة وتبقى كسلان؟ 😴','Breaking News 🚨 Local human spotted overthinking again. Experts recommend snacks.','Congratulations! You’ve been promoted to CEO of Doing Absolutely Nothing 👑','مساء الخير يا أستاذ، حضرتك مطالب بالابتسام فورًا بقرار من وزارة جميلة لشؤون السعادة 😂','ليه لما بننام نقول 5 دقايق ونصحى بعد 3 ساعات؟ 😭','تحديث مهم: تم إيقاف العمليات العقلية غير الضرورية 15 دقيقة. برجاء إعادة التشغيل بعد وجبة خفيفة.','ليه الكمبيوتر راح للدكتور؟ عشان عنده فيروس 🤒😂','الأخطبوط معاه 3 قلوب… وإنت لسه محتار في قلب واحد؟ 🐙','العسل مبيبوظش أبدًا. إنت كمان بتتحسن مع الوقت 🍯','لو الدنيا باظت، نرجعها تاني. Deal?','أنا عندي اقتراح: نلغي المشاكل أسبوع ونشوف الدنيا هتعمل إيه من غيرنا.'];
+const LET=[['Open when you’re sad','عارفة إن مش كل الأيام حلوة، ومش لازم تضحك وإنت مش حاسس. خد وقتك، وأنا بتمنالك راحة ❤️'],['Open when you’re overwhelmed','رتّب أفكارك واحدة واحدة. مش لازم كل حاجة تتحل النهارده. خد نفس.'],['Open when you can’t sleep','سيب الموبايل شوية، ونفس عميق، ويا رب تنام نومة هادية. تصبح على خير ❤️'],['Open when you feel lonely','حتى لو مش جنبك، فيه حد بيتمنالك الخير بجد وبيفكر فيك. You’re not alone.'],['Open when you need encouragement','إنت أقوى مما شايف نفسك، وبتحاول، وده كفاية. جميلة فخورة بيك.'],['Open when you feel like giving up','متستسلمش لنفسك. ادي نفسك فرصة تانية وتالتة. خطوة صغيرة بس وكفاية.'],['Open when you need a smile','Breaking News 🚨 تم رصد شخص جميل مكشر من غير سبب. العلاج: ضحكة دلوقتي 😂'],['Open just because','مفيش سبب، أنا بس حبيت أفكرك إنك تستاهل كل حاجة حلوة ❤️']];
+let lo=-1;
+function silly(){return `<h2>The Silly Zone 🤡</h2><div class="card msg" style="font-size:1.15rem">${note||'دوس وشوف إيه العبث النهارده 😂'}</div><div style="text-align:center"><button class="btn" onclick="note=pick('sl',SIL);render()">🎲 عبث عشوائي</button></div>`}
+function letters(){return `<h2>Letters From Gamilla 💌</h2><div class="grid">${LET.map((l,i)=>`<button class="tile" style="background:var(--${['pk','lv','bl','mt'][i%4]})" onclick="lo=${i};snd(620,.2);burst('💌');render()"><span class="i">${lo===i?'💌':'✉️'}</span>${l[0]}</button>`).join('')}</div>${lo>=0?`<div class="card" style="font-size:1.15rem;line-height:1.9;animation:pop .5s"><b>${LET[lo][0]}</b><p>${LET[lo][1]}</p>— جميلة ❤️</div>`:''}`}
+function surprise(){const d=Math.floor(Date.now()/864e5);return `<h2>Daily Surprise 🎁</h2><div class="card msg bob" style="font-size:1.2rem;padding:28px">${SUR[d%SUR.length]}</div><p class="sub">بكرة فيه مفاجأة جديدة ✨</p>`}
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function wall(){S.wall=S.wall||[];return `<h2>Good Things Wall 🌷</h2><div class="card"><input id="gw" maxlength="80" placeholder="حاجة حلوة حصلت النهارده…"><button class="btn" onclick="addW()">علّقها 🌷</button></div><div class="grid">${S.wall.map((w,i)=>`<div class="card" style="background:var(--${['pk','lv','bl','mt'][i%4]});margin:0">${esc(w)}</div>`).join('')||'<p class="sub">الحيطة فاضية… وأول حاجة حلوة هتنورها ✨</p>'}</div>`}
+function addW(){const v=$('#gw').value.trim();if(!v)return;S.wall.push(v);burst('🌷');toast(pick('wl',['Yayyy! شطور ❤️','حلو أوي! فخورة بيك ❤️','One little good thing, saved ⭐']));save();render()}
+function rain(){return `<div class="rainbg">${Array.from({length:28},(_,i)=>`<i class="drop" style="left:${i*3.6}%;animation-delay:${(i*.37)%1.4}s"></i>`).join('')}</div><h2>Rainy Day Mode 🌧️</h2><div class="card msg" style="font-size:1.15rem;line-height:2">It’s okay. Today doesn’t have to be productive.<br>You don’t have to fix everything right now.<br>Just take your time.<br>One moment at a time. ❤️</div><div class="card" style="text-align:center"><div class="breathe">🫧</div><p>شهيق… زفير… براحتك</p></div><p class="msg">${pick('rn',['النهارده مفيش مطلوب منك أي حاجة ☔','جميلة قاعدة معاك تحت المطر ☕','You’re allowed to rest without feeling guilty.'])}</p>`}
+function hugs(){return `<h2>Virtual Hug 🤍</h2><button class="jar bob" style="font-size:8rem" onclick="S.hg=(S.hg||0)+1;snd(440,.3);burst('🤍');note=pick('hg',HUG);render()">🫂</button><div class="card msg">${note||'دوس على الحضن'}</div><p class="sub">حضنات اتاخدت: ${S.hg||0}</p>`}
+// ===== prettier baby =====
+function face2(mood,look){const g=look==='girl';
+ const eyes=mood==='sleep'?'<path d="M70 96q11 9 22 0M108 96q11 9 22 0" stroke="#3b2a45" stroke-width="4" fill="none" stroke-linecap="round"/>':mood==='laugh'?'<path d="M70 98q11-13 22 0M108 98q11-13 22 0" stroke="#3b2a45" stroke-width="4" fill="none" stroke-linecap="round"/>':'<ellipse cx="81" cy="97" rx="9" ry="11" fill="#3b2a45"/><ellipse cx="119" cy="97" rx="9" ry="11" fill="#3b2a45"/><circle cx="85" cy="92" r="4" fill="#fff"/><circle cx="123" cy="92" r="4" fill="#fff"/><circle cx="78" cy="101" r="2" fill="#fff"/><circle cx="116" cy="101" r="2" fill="#fff"/>';
+ const m={eat:'<ellipse cx="100" cy="129" rx="8" ry="10" fill="#c0476b"/>',laugh:'<path d="M83 120q17 26 34 0z" fill="#c0476b"/><path d="M92 128q8 6 16 0" fill="#ff8fa8"/>',sleep:'<path d="M93 128q7 4 14 0" stroke="#3b2a45" stroke-width="3" fill="none" stroke-linecap="round"/>',calm:'<path d="M89 124q11 8 22 0" stroke="#3b2a45" stroke-width="3" fill="none" stroke-linecap="round"/>',happy:'<path d="M86 121q14 15 28 0" stroke="#3b2a45" stroke-width="3.5" fill="none" stroke-linecap="round"/>'}[mood]||'';
+ const hair=g?'<path d="M62 70q38-48 76 0q-38-22-76 0z" fill="#8a5a44"/><ellipse cx="88" cy="38" rx="14" ry="9" fill="#ff7aa8" transform="rotate(-25 88 38)"/><ellipse cx="116" cy="38" rx="14" ry="9" fill="#ff7aa8" transform="rotate(25 116 38)"/><circle cx="102" cy="40" r="7" fill="#ff4f8b"/>':'<path d="M64 72q36-44 72 0q-36-18-72 0z" fill="#8a5a44"/><path d="M100 36q-14-22 6-24q14 4 0 18" stroke="#8a5a44" stroke-width="6" fill="none" stroke-linecap="round"/>';
+ return `<svg viewBox="0 0 200 215" width="220" height="236" class="bob" role="img" aria-label="baby"><ellipse cx="100" cy="207" rx="62" ry="8" fill="#0002"/><path d="M60 168q40-22 80 0l8 38H52z" fill="${g?'#ffc2da':'#b9dcf7'}"/><path d="M84 164q16 14 32 0" stroke="#fff" stroke-width="5" fill="none"/><text x="88" y="196" font-size="22">⭐</text><circle cx="58" cy="182" r="10" fill="#ffdcc8"/><circle cx="142" cy="182" r="10" fill="#ffdcc8"/><circle cx="100" cy="98" r="66" fill="#ffdcc8"/><circle cx="36" cy="102" r="12" fill="#ffdcc8"/><circle cx="164" cy="102" r="12" fill="#ffdcc8"/>${hair}<circle cx="66" cy="118" r="10" fill="#ffadc0" opacity=".75"/><circle cx="134" cy="118" r="10" fill="#ffadc0" opacity=".75"/><ellipse cx="100" cy="111" rx="4" ry="3" fill="#f4b9a0"/>${eyes}${m}${mood==='sleep'?'<text x="150" y="50" font-size="26">💤</text>':''}${mood==='eat'?'<text x="130" y="150" font-size="34">🍼</text>':''}${mood==='laugh'?'<text x="150" y="44" font-size="24">✨</text><text x="30" y="60" font-size="20">✨</text>':''}</svg>`}
+// ===== games with levels =====
+S.lv=S.lv||{mem:1,emo:1,stars:1};S.gw=S.gw||0;let G=null;
+function go(v){clearInterval(G&&G.iv);G=null;const b=SEC.filter(s=>BUILT.includes(s[0])&&unlocked(s[0])).length;view=v;note='';if(BUILT.includes(v))S.ex[v]=1;const a=SEC.filter(s=>BUILT.includes(s[0])&&unlocked(s[0])).length;if(a>b)setTimeout(()=>toast(R(['Wait! There’s something new for you! ✨','You unlocked a new corner of your happy place!','Another little world has appeared!'])),500);save();render();window.scrollTo(0,0)}
+
+const EQ=[['🦁👑','The Lion King','Frozen','Cars'],['🧊👸','Frozen','Shrek','Up'],['🐟🔍','Finding Nemo','Jaws','Moana'],['🕷️🧍','Spider-Man','Batman','Hulk'],['🚢💔','Titanic','Avatar','Joker'],['🐢🍕','Ninja Turtles','Kung Fu Panda','Sonic'],['🌧️☂️','مطر','شمس','ثلج'],['🏠🎈👴','Up','Coco','Soul'],['🧞‍♂️🪔','Aladdin','Tarzan','Mulan'],['🐭👨‍🍳','Ratatouille','Zootopia','Bolt']];
+function play(){
+ if(!G)return `<h2>Play & Forget 🎮</h2><div class="grid">${GM.map(([id,t,i,c,u])=>{const ok=S.gw>=u;return `<button class="tile" style="background:var(--${c})" ${ok?`onclick="startG('${id}')"`:'disabled'}><span class="i">${ok?i:'🔒'}</span>${t}<small>${ok?'Level '+S.lv[id]:'خلّص مرحلة الأول 🔓'}</small></button>`}).join('')}</div>`;
+ if(G.done)return `<h2>${G.t}</h2><div class="card msg">${G.m}</div><div style="text-align:center"><button class="btn" onclick="startG('${G.id}')">Next level ▶</button><button class="btn alt" onclick="go('play')">كل الألعاب</button></div>`;
+ return G.id==='mem'?memV():G.id==='emo'?emoV():starsV()}
+function win(){S.gw++;S.lv[G.id]++;G.done=1;G.t='Level complete! 🎉';G.m=pick('w',['شطور يا ولا 😂❤️','Look at you winning!','Gamilla is proud of you! 🥹','حلو أوي! فخورة بيك ❤️'])+' — المرحلة الجاية أصعب شوية، بس من غير ضغط.';burst('⭐');if(S.gw===1)setTimeout(()=>toast('Wait! New game: Emoji Guess 🤔✨'),600);if(S.gw===2)setTimeout(()=>toast('Another little game has appeared! ⭐'),600);save();render()}
+function startG(id){clearInterval(G&&G.iv);const l=S.lv[id];
+ if(id==='mem'){const p=Math.min(3+l,8);G={id,c:EM.slice(0,p).concat(EM.slice(0,p)).sort(()=>Math.random()-.5),f:[],m:[],mv:0}}
+ else if(id==='emo')G={id,q:[...EQ].sort(()=>Math.random()-.5).slice(0,3),i:0};
+ else G={id,s:0,tg:Math.min(4+l*3,18),t:15};
+ render();if(id==='stars')runStars()}
+function memV(){return `<h2>Memory Cards · Level ${S.lv.mem}</h2><p class="sub">Moves: ${G.mv}</p><div class="mem">${G.c.map((e,i)=>{const u=G.f.includes(i)||G.m.includes(i);return `<button class="mc ${u?'up':''} ${G.m.includes(i)?'ok':''}" onclick="flip(${i})">${u?e:'?'}</button>`}).join('')}</div>`}
+function flip(i){if(G.lock||G.f.includes(i)||G.m.includes(i))return;snd(500+i*20,.1);G.f.push(i);if(G.f.length==2){G.mv++;const[a,b]=G.f;if(G.c[a]===G.c[b]){G.m.push(a,b);G.f=[];snd(900,.2);if(G.m.length===G.c.length)return win()}else{G.lock=1;render();setTimeout(()=>{if(G){G.f=[];G.lock=0;render()}},800);return}}render()}
+function emoV(){const q=G.q[G.i];const o=G.o||(G.o=q.slice(1).sort(()=>Math.random()-.5));return `<h2>Emoji Guess · Level ${S.lv.emo}</h2><p class="sub">${G.i+1}/3</p><div class="card" style="text-align:center;font-size:3.5rem">${q[0]}</div><div class="msg">${G.h||'خمّن الفيلم أو الكلمة 😄'}</div><div class="grid">${o.map(x=>`<button class="btn alt" onclick="ans(this.textContent)">${x}</button>`).join('')}</div>`}
+function ans(x){const q=G.q[G.i];if(x===q[1]){snd(900,.2);burst('✨');G.i++;G.o=0;G.h='';if(G.i>=3)return win()}else{G.h=R(['قريب! جرب تاني 😂','مش دي 🤭 كمّل','Almost! Try again 💗']);snd(300,.2)}render()}
+function starsV(){return `<h2>Catch the Stars ⭐ · Level ${S.lv.stars}</h2><p class="sub">امسك <b>${G.tg}</b> نجمة في 15 ثانية — <span id="sc">0</span> / ${G.tg} · ⏱ <span id="tm">15</span></p><div id="sky" style="position:relative;height:320px;overflow:hidden;border-radius:24px;background:linear-gradient(var(--lv),var(--bl))"></div>`}
+function runStars(){const g=G;g.iv=setInterval(()=>{if(G!==g){clearInterval(g.iv);return}g.k=(g.k||0)+1;const sky=$('#sky');if(!sky)return;
+ if(g.k%2===0){g.t--;$('#tm').textContent=g.t;if(g.t<=0){clearInterval(g.iv);if(g.s>=g.tg)return win();G=null;toast('قربت! جرب تاني، مفيش ضغط 🥹');return render()}}
+ const b=document.createElement('button');b.className='st';b.textContent='⭐';b.style.left=Math.random()*85+'%';b.onclick=()=>{g.s++;$('#sc').textContent=g.s;snd(700+g.s*40,.12);b.remove()};sky.appendChild(b);setTimeout(()=>b.remove(),3000)},500)}
+// ===== varied sounds =====
+function tn(f,d,t='sine',at=0,v=.07,f2){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),s=AC.currentTime+at;o.type=t;o.frequency.setValueAtTime(f,s);if(f2)o.frequency.linearRampToValueAtTime(f2,s+d);g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g);g.connect(AC.destination);o.start(s);o.stop(s+d)}catch(e){}}
+const giggle=()=>[700,850,780,950,820,1000].forEach((f,i)=>tn(f,.09,'triangle',i*.1,.08));
+const cry=()=>[0,.45,.9].forEach(t=>tn(620,.4,'sawtooth',t,.035,430));
+const coo=()=>{tn(500,.4,'sine',0,.07,650);tn(650,.4,'sine',.4,.06,520)};
+const munch=()=>[0,.2,.4].forEach(t=>tn(180,.08,'square',t,.05));
+const lull=()=>[523,440,392,330].forEach((f,i)=>tn(f,.5,'sine',i*.45,.05));
+function clap(){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();for(let i=0;i<3;i++){const n=AC.sampleRate*.05,b=AC.createBuffer(1,n,AC.sampleRate),d=b.getChannelData(0);for(let j=0;j<n;j++)d[j]=(Math.random()*2-1)*(1-j/n);const s=AC.createBufferSource(),g=AC.createGain();s.buffer=b;g.gain.value=.25;s.connect(g);g.connect(AC.destination);s.start(AC.currentTime+i*.18)}}catch(e){}}
+function babySound(id){({feed:()=>{munch();setTimeout(giggle,700)},water:()=>[0,.15,.3].forEach(t=>tn(300,.1,'sine',t,.06,200)),play:()=>{giggle();setTimeout(clap,600)},hug:coo,bath:()=>{cry();setTimeout(giggle,1500)},story:lull,sleep:lull}[id]||coo)()}
+document.addEventListener('keydown',e=>{if(G&&G.id==='cars'){if(e.key==='ArrowLeft')cmv(-1);if(e.key==='ArrowRight')cmv(1)}});
+// ===== messages =====
+RL.push('إنت شطور أوي، وأنا مش بقولها كتير 😂','يا رب يومك يعدي حلو ويفرحك ❤️','مفيش حاجة اسمها تأخير، كل واحد ليه ميعاده ✨','النهارده خد استراحة من كل حاجة، العالم هيستناك ☕','أنا بتمنالك أيام أهدى وأحلى دايمًا.','وشك لما بيضحك أحلى، فضحك بقى 😂','جميلة بتقولك: متشيلش هم، ربنا كريم ❤️','اشرب ميه وفرد ضهرك، دي أوامر عليا 😂','إنت مش لوحدك، حتى لو حاسس كده.','كل خطوة صغيرة بتفرق، صدقني.');
+SIL.push('ليه الفرخة عدت الشارع؟ عشان تروح الجهة التانية 😂 (آسفة مفيش أحسن من كده)','لو الكسل رياضة أولمبية، إنت هتاخد دهب وإنت نايم 🥇','Breaking News 🚨 مصدر مطلع: الشاي اتأخر 5 دقايق والبلد في حالة طوارئ ☕');
+// ===== baby house =====
+let room='living',bx=45;
+const ROOMS={living:['🛋️ الصالة','#ffe9f1','🪟🛋️🪴'],kitchen:['🍽️ المطبخ','#fff3d6','🧊🍳🥘'],bath:['🛁 الحمام','#d9f0fb','🚿🛁🧴'],bed:['🛏️ الأوضة','#e6defa','🌙🧸🪟']};
+const ITEMS={living:[['🧸','play'],['⚽','play'],['🎈','play'],['🤗','hug']],kitchen:[['🍼','feed'],['🍎','feed'],['🍌','feed'],['💧','water']],bath:[['🧼','bath'],['🦆','bath']],bed:[['📖','story']]};
+const RU={living:0,kitchen:0,bath:6,bed:9};
+function baby(){const b=S.baby;if(!b)return setup();if(b.cert)return certView();
+ const k=b.nick||b.name,t=new Date(),isBd=b.bday&&b.bday.slice(5)===String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+ const bars=[['h','شبعان 🍼'],['p','سعيد 😊'],['e','طاقة ⚡']].map(([x,l])=>`<div style="flex:1;min-width:90px"><small>${l}</small><div class="bar"><i style="width:${b.st[x]}%"></i></div></div>`).join('');
+ const tabs=Object.keys(ROOMS).map(r=>{const ok=S.n>=RU[r];return `<button class="btn ${r===room?'':'alt'}" ${ok?`onclick="room='${r}';render()"`:'disabled'}>${ok?ROOMS[r][0]:'🔒'}</button>`}).join('');
+ const items=b.asleep?`<button class="btn" onclick="wake()">☀️ صحّيه</button>`:(ITEMS[room]||[]).filter(([e,a])=>S.n>=ACT[a].u).map(([e,a])=>`<button class="it" onpointerdown="dragStart(event,'${a}')">${e}</button>`).join('');
+ return `<h2>Treat Your Baby Self 👶</h2>${isBd?`<div class="card cert"><div style="font-size:2.2rem">🎂🎈🎉</div><b>عيد ميلاد سعيد يا ${k}!</b><br>جميلة بتقولك: كل سنة وإنتوا طيبين، وهدية صغيرة 🎁 قبعة الاحتفال 🥳</div>`:''}
+ <div style="text-align:center">${tabs}</div>
+ <div id="house" class="house" style="background:${ROOMS[room][1]}" onclick="walkTo(event)"><div class="dec">${ROOMS[room][2]}</div>${room==='bed'?`<div class="bedbig" onclick="event.stopPropagation();bedtime()">🛏️</div>`:''}
+ <div id="bb" class="bb" style="left:${bx}%" onclick="event.stopPropagation();poke(event)">${face2(b.asleep?'sleep':bmood,b.look)}<div class="legs"><i></i><i></i></div></div></div>
+ <p class="sub" style="font-size:.9rem">${b.asleep?'البيبي نايم 😴':room==='bed'?'دوس على السرير عشان ينام، أو اسحب الحدوتة ليه 📖':'اسحب الحاجات ناحية البيبي، أو دوس على الأرض عشان يمشي، أو دوس عليه 🤭'}</p>
+ <div class="items">${items}</div><div style="text-align:center"><button class="btn" onclick="echo()">🎤 قول حاجة للبيبي</button></div><div class="msg">${bmsg||`أهلاً بيك! ${k} مستنيك 🥹`}</div>
+ <div class="card" style="display:flex;gap:8px;flex-wrap:wrap">${bars}</div>
+ <div style="text-align:center"><button class="btn alt" onclick="S.baby.cert=1;render()">📜 شهادة الميلاد</button><button class="btn alt" onclick="if(confirm('تعدلي بيانات البيبي؟')){S.baby.edit=1;render()}">⚙️ تعديل</button></div>`}
+function walkTo(e){if(S.baby.asleep)return;const r=$('#house').getBoundingClientRect();bx=Math.max(14,Math.min(86,(e.clientX-r.left)/r.width*100));const bb=$('#bb');bb.style.left=bx+'%';bb.classList.add('walk');tn(400,.06,'triangle');setTimeout(()=>bb.classList.remove('walk'),1200);setTimeout(()=>tn(420,.06,'triangle'),400);setTimeout(()=>tn(440,.06,'triangle'),800)}
+function dragStart(e,id){e.preventDefault();const el=e.currentTarget.cloneNode(true);el.className='drag';document.body.appendChild(el);const mv=ev=>{el.style.left=ev.clientX-24+'px';el.style.top=ev.clientY-24+'px'};mv(e);const up=ev=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);el.remove();const r=$('#bb').getBoundingClientRect();if(ev.clientX>r.left-20&&ev.clientX<r.right+20&&ev.clientY>r.top-20&&ev.clientY<r.bottom+20)act(id);else toast('قرّبها من البيبي 😄')};addEventListener('pointermove',mv);addEventListener('pointerup',up)}
+function poke(){const b=S.baby,k=b.nick||b.name;if(b.asleep)return;S.n++;const r=Math.random();
+ if(r<.45){giggle();bmood='laugh';bmsg=pick('pk',['هههه! '+k+' بيضحك 🥰','Look who’s smiling! You made someone’s day better.','مين البيبي الحلو ده؟ ❤️'])}
+ else if(r<.8){clap();bmood='laugh';bmsg=pick('pc',[k+' بيسقف! 👏👏','شطور يا بابا البيبي 😂','Gamilla is proud of you!'])}
+ else{cry();bmood='calm';bmsg=k+' اتخض شوية 🥹 حضنه بسرعة! (وانت كمان محتاج حضن)'}
+ save();render()}
+function bedtime(){if(S.n<ACT.sleep.u){toast('لسه بدري عليها 🌙 العب مع البيبي شوية الأول');return}bx=22;$('#bb')&&($('#bb').style.left='22%');setTimeout(()=>act('sleep'),1200)}
+// ===== games =====
+const CD=['🍬','🍭','🍩','🍓','🍪','🧁'];
+EQ.push(['🦇🌃','Batman','Superman','Thor'],['🧙‍♂️⚡','Harry Potter','Gandalf','Merlin'],['🦖🌴','Jurassic Park','Godzilla','Kong'],['🤖❤️🌱','WALL-E','Robots','Big Hero 6'],['🐻🍯','Winnie the Pooh','Kung Fu Panda','Paddington'],['🧜‍♀️🌊','The Little Mermaid','Moana','Frozen'],['🍔🧽','SpongeBob','Patrick','Mr. Crabs'],['👻🏠','Casper','Coco','Monsters Inc'],['🐘🔵','الفيل الأزرق','الجزيرة','الممر'],['🏫😂🎓','مدرسة المشاغبين','سيما علي بابا','عسكر في المعسكر'],['🕌🌙','رمضان','العيد','الجمعة'],['☕🌅','صباح الخير','تصبح على خير','مساء الفل'],['🍕🇮🇹','بيتزا','كشري','فطير'],['🐪🏜️','جمل','حصان','فيل'],['💍👰🤵','فرح','جنازة','امتحان'],['🥶❄️🏔️','شتا','صيف','ربيع'],['📱🔋😱','الشاحن!','المفتاح','المحفظة'],['😴🛏️⏰','صحيان بدري','نوم','أكل'],['🇪🇬🔺','الأهرامات','برج القاهرة','النيل'],['🧊🚢','تيتانيك','نيمو','سندباد']);
+const GM=[['mem','Memory Cards','🃏','bl',0],['emo','Emoji Guess ∞','🤔','pk',1],['stars','Catch the Stars','⭐','mt',2],['candy','Candy Pop','🍬','lv',3],['cars','Road Trip','🚗','bl',4]];
+S.lv.candy=S.lv.candy||1;S.lv.cars=S.lv.cars||1;
+function play(){
+ if(!G)return `<h2>Play & Forget 🎮</h2><div class="grid">${GM.map(([id,t,i,c,u])=>{const ok=S.gw>=u;return `<button class="tile" style="background:var(--${c})" ${ok?`onclick="startG('${id}')"`:'disabled'}><span class="i">${ok?i:'🔒'}</span>${t}<small>${ok?(id==='emo'?'Endless ∞':'Level '+S.lv[id]):'خلّص مرحلة في اللعبة اللي قبلها 🔓'}</small></button>`}).join('')}</div>`;
+ if(G.done)return `<h2>${G.t}</h2><div class="card msg">${G.m}</div><div style="text-align:center"><button class="btn" onclick="startG('${G.id}')">${G.fail?'Try again ↻':'Next level ▶'}</button><button class="btn alt" onclick="go('play')">كل الألعاب</button></div>`;
+ return {mem:memV,emo:emoV,stars:starsV,candy:candyV,cars:carsV,whack:whackV,simon:simonV,ttt:tttV,bird:birdV}[G.id]()}
+function startG0(id){clearInterval(G&&G.iv);const l=S.lv[id];
+ if(id==='mem'){const p=Math.min(3+l,8);G={id,c:EM.slice(0,p).concat(EM.slice(0,p)).sort(()=>Math.random()-.5),f:[],m:[],mv:0}}
+ else if(id==='emo')G={id,q:[...EQ].sort(()=>Math.random()-.5),i:0,sc:0};
+ else if(id==='stars')G={id,s:0,tg:Math.min(4+l*3,18),t:15};
+ else if(id==='candy'){G={id,sc:0,tg:120+l*60,mv:15,sel:null};do{G.b=Array.from({length:36},()=>R(CD))}while(fm().length)}
+ else G={id,l:1,o:[],k:0,t:10+l*3,tg:10+l*3};
+ render();if(id==='stars')runStars();if(id==='cars')runCars()}
+function emoV(){const q=G.q[G.i];const o=G.o||(G.o=q.slice(1).sort(()=>Math.random()-.5));return `<h2>Emoji Guess ∞</h2><p class="sub">Score: ${G.sc} — مفيش نهاية، العب براحتك</p><div class="card" style="text-align:center;font-size:3.5rem">${q[0]}</div><div class="msg">${G.h||'خمّن الفيلم أو الكلمة 😄'}</div><div class="grid">${o.map(x=>`<button class="btn alt" onclick="ans(this.textContent)">${x}</button>`).join('')}</div><div style="text-align:center"><button class="btn alt" onclick="go('play')">خروج</button></div>`}
+function ans(x){const q=G.q[G.i];if(x===q[1]){tn(880,.15);tn(1100,.2,'sine',.12);burst('✨');G.sc++;G.i=(G.i+1)%G.q.length;G.o=0;G.h=pick('eh',['برافو! 🎉','شطور 😂❤️','Correct! 🌟','حلو أوي!']);if(G.sc===5&&!S.eg){S.eg=1;S.gw++;save();toast('Another little game has appeared! 🍬')}}else{G.h=R(['قريب! جرب تاني 😂','مش دي 🤭','Almost! 💗']);tn(260,.25,'sawtooth',0,.04)}render()}
+function candyV(){return `<h2>Candy Pop 🍬 · Level ${S.lv.candy}</h2><p class="sub">Score ${G.sc}/${G.tg} · Moves ${G.mv} — بدّل حلوتين جنب بعض عشان تعمل 3 زي بعض</p><div class="mem" style="grid-template-columns:repeat(6,1fr)">${G.b.map((c,i)=>`<button class="mc ${G.sel===i?'up':''}" style="font-size:1.5rem;padding:0" onclick="cpick(${i})">${c||''}</button>`).join('')}</div>`}
+function fm(){const m=new Set,b=G.b;for(let r=0;r<6;r++)for(let c=0;c<6;c++){const i=r*6+c,v=b[i];if(!v)continue;if(c<4&&v===b[i+1]&&v===b[i+2])[i,i+1,i+2].forEach(x=>m.add(x));if(r<4&&v===b[i+6]&&v===b[i+12])[i,i+6,i+12].forEach(x=>m.add(x))}return[...m]}
+function cpick(i){if(G.lock)return;if(G.sel==null){G.sel=i;snd(600,.08);return render()}const a=G.sel;G.sel=null;if(!(Math.abs(a-i)===1&&Math.floor(a/6)===Math.floor(i/6)||Math.abs(a-i)===6))return render();[G.b[a],G.b[i]]=[G.b[i],G.b[a]];if(!fm().length){[G.b[a],G.b[i]]=[G.b[i],G.b[a]];tn(200,.2,'sawtooth');return render()}G.mv--;G.lock=1;cstep()}
+function cstep(){if(!G||G.id!=='candy')return;const m=fm();if(!m.length){G.lock=0;if(G.sc>=G.tg)return win();if(G.mv<=0){G.done=1;G.fail=1;G.t='قربت! 🥹';G.m='خلصت الحركات، بس إنت شاطر. جرب تاني براحتك ❤️'}return render()}
+ m.forEach(x=>G.b[x]=null);G.sc+=m.length*10;tn(500+m.length*40,.15,'triangle');for(let c=0;c<6;c++){const col=[];for(let r=5;r>=0;r--)if(G.b[r*6+c])col.push(G.b[r*6+c]);while(col.length<6)col.push(R(CD));for(let r=5;r>=0;r--)G.b[r*6+c]=col[5-r]}render();setTimeout(cstep,350)}
+function carsV(){return `<h2>Road Trip 🚗 · Level ${S.lv.cars}</h2><p class="sub">اتفادى العربيات ${G.tg} ثانية — ⏱ <span id="ct">${G.t}</span></p><div id="road" class="road" onclick="cmove(event)"></div><div style="text-align:center"><button class="btn" onclick="cmv(-1)">◀</button><button class="btn" onclick="cmv(1)">▶</button></div>`}
+function cmv(d){if(G&&G.id==='cars'&&!G.done){G.l=Math.max(0,Math.min(2,G.l+d));tn(450,.05,'square',0,.03);cdraw()}}
+function cmove(e){const r=e.currentTarget.getBoundingClientRect();cmv(e.clientX<r.left+r.width/2?-1:1)}
+function cdraw(){const r=$('#road');if(!r)return;r.innerHTML=G.o.map(o=>`<i style="left:${o.l*33.3+3}%;top:${o.y}%">${o.e}</i>`).join('')+`<i style="left:${G.l*33.3+3}%;top:82%">🚗</i>`}
+function runCars(){const g=G;cdraw();g.iv=setInterval(()=>{if(G!==g){clearInterval(g.iv);return}g.k++;g.o.forEach(o=>o.y+=3.5+S.lv.cars*.4);g.o=g.o.filter(o=>o.y<100);if(g.k%Math.max(5,10-S.lv.cars)===0)g.o.push({l:Math.floor(Math.random()*3),y:-10,e:R(['🚙','🚌','🚧','🚕'])});
+ if(g.o.some(o=>o.l===g.l&&o.y>68&&o.y<92)){clearInterval(g.iv);g.done=1;g.fail=1;g.t='اتخبطت 😂';g.m='ولا يهمك، العربية بخير! جرب تاني ❤️';tn(150,.4,'sawtooth');return render()}
+ if(g.k%10===0){g.t--;$('#ct')&&($('#ct').textContent=g.t);if(g.t<=0){clearInterval(g.iv);return win()}}cdraw()},100)}
+// ===== challenges =====
+const CH=[['The Music Break','🎧','شغّل أغنية بتحبها، وابعد عن أي حاجة بتشغلك، واستمتع بيها من غير ما تعمل حاجة تانية.'],['Fresh Air Mission','🌤️','اخرج من الأوضة شوية، خد نفس هوا نضيف، واقعد في مكان هادي 10 دقايق.'],['Your Favorite Drink','☕','حضّر لنفسك مشروب بتحبه، واقعد استمتع بيه براحتك من غير استعجال.'],['The Little Walk','🚶','امشي 10–15 دقيقة، حتى لو لفة صغيرة حوالين البيت.'],['Sunshine Hunter','☀️','دور على مكان فيه شمس، واقعد فيه شوية واستمتع بالدفا.'],['No Phone Time','📵','سيب موبايلك 15 دقيقة، واعمل أي حاجة بتحبها بعيد عن الشاشة.'],['Treat Yourself','🍫','كافئ نفسك بحاجة بتحبها النهارده، حتى لو شوكولاتة أو أكلة صغيرة.'],['Sleep Like a Baby','💤','حاول تنام بدري النهارده، وادي جسمك فرصة يرتاح كويس.'],['A Little Reset','🧹','رتّب حتة صغيرة من أوضتك أو مكتبك، مش مطلوب ترتب الدنيا كلها 😂'],['Take Care of You','🧴','اعمل حاجة بسيطة تهتم بيها بنفسك، زي غسل وشك أو دش دافي.'],['The Hydration Challenge','💧','اشرب مية كفاية النهارده، ومتنساش تهتم بنفسك وسط انشغالك.'],['Slow Down','🌷','اقعد 10 دقايق من غير مذاكرة ولا شغل ولا تفكير في اللي وراك. بس ريّح دماغك.'],['Random Dance Challenge','💃','شغّل أغنية بتحبها وارقص عليها دقيقة، حتى لو رقصك كارثة 😂'],['Funny Face Mission','🤪','بص في المراية واعمل أغرب تعبير وش تقدر عليه، وحاول متضحكش.'],['Meme Collector','😂','دور على 3 ميمز يضحكوك واحفظهم، عايزين نضمن جرعة ضحك النهارده.'],['The Inner Child','🎈','العب لعبة كنت بتحبها وإنت صغير، حتى لو لعبة بسيطة على الموبايل.'],['Emoji Story','🎭','احكي يومك كله بـ5 إيموجيز بس، من غير أي كلام.'],['Silly Search','🔍','ابحث عن أغرب معلومة تلاقيها على الإنترنت، واتعلم حاجة جديدة محدش طلبها منك 😂'],['One Good Thing','🌻','اكتب حاجة واحدة حلوة حصلتلك النهارده، مهما كانت بسيطة.','wall'],['Proud of Yourself','⭐','افتكر حاجة عملتها مؤخرًا وخلتك فخور بنفسك، حتى لو محدش لاحظها غيرك.'],['Kindness Mission','🤍','اعمل حاجة لطيفة لشخص النهارده، حتى لو كلمة حلوة أو مساعدة بسيطة.'],['Dream a Little','🌙','اكتب حاجة نفسك تعملها في المستقبل، حتى لو حلم صغير.'],['A Favorite Memory','📸','افتكر ذكرى حلوة حصلتلك، واسترجع تفاصيلها اللي بتخليك تبتسم.'],['Compliment Yourself','❤️','اكتب 3 حاجات بتحبها في نفسك، وممنوع تقلل من أي واحدة فيهم.'],['Gamilla’s Mission','💌','افتح سكشن الرسائل من جميلة، واختار رسالة واقرأها للآخر. عندي كلام صغير عايزة أوصلهولك.','letters'],['Make Me Smile Challenge','😂','اختار ميم أو صورة مضحكة وابعتها لجميلة بنفسك من برا الموقع، عايزة أشوف حس الفكاهة بتاعك 😂'],['Guess What?','👀','افتح الأسئلة العشوائية في Silly Zone وجاوب بصراحة، وممنوع تفكر كتير!','silly'],['A Little Surprise','🎁','روح افتح سكشن المفاجآت اليومية وشوف إيه اللي مستنيك.','surprise'],['Baby Duty','👶','روح اطمن على البيبي بتاعك، واعمل معاه نشاط صغير. شوف بابا هيعرف يهتم بيه ولا لأ 😂','baby'],['Secret Mission','🔐','المهمة السرية: بص لنفسك في المراية 10 ثواني، وقول بصوت عالي «أنا بحاول، وده كفاية». وبعدها ابتسم، ونشوف هتقدر ولا لأ 😂']];
+const CM=['ولو خلصت التحدي ابعتلي إنك خلصته يا ولا 😂❤️','خلصت؟ طب ابعتلي بقى وقولي عملت التحدي 😂❤️','مستنية أعرف نفذت المهمة ولا هتكسل كالعادة؟ 😂','أول ما تخلص ابعتلي، عايزة أعرف أخبارك ❤️','Don’t forget to tell me when you’re done! 🥹','خلصت المهمة؟ يلا مستنية تقرير الإنجاز يا بطل 😂'];
+const OK=['Yayyy! I’m proud of you! ❤️','شطور يا ولا 😂❤️','Look at you completing missions!','Gamilla is proud of you! 🥹','One little achievement unlocked! ⭐','حلو أوي! فخورة بيك ❤️','Mission accomplished! 😂'];
+function pickCh(av){S.cr=S.cr||[];let i,n=0;do{i=Math.floor(Math.random()*av);n++}while(S.cr.includes(i)&&n<40);S.cr=[...S.cr,i].slice(-6);S.cc=i;S.cm=pick('cm',CM);S.rv=0;save()}
+function chal(){S.cd=S.cd||{};const av=Math.min(30,6+count()*3);if(S.cc==null||S.cc>=av)pickCh(av);const c=CH[S.cc],dn=S.cd[c[0]];
+ return `<h2>Tiny Little Challenges ⭐</h2><p class="sub">${Object.keys(S.cd).length} اتعملوا · ${av}/30 متاحة (والباقي بيظهر وانت بتستكشف)</p><div class="card" style="text-align:center;animation:pop .5s"><div style="font-size:3.5rem">${c[1]}</div><h3 style="direction:ltr">${c[0]}</h3><p style="font-size:1.1rem">${S.cc===29&&!S.rv?`<button class="btn alt" onclick="S.rv=1;render()">🔐 افتح المهمة السرية</button>`:c[2]}</p>${c[3]?`<button class="btn alt" onclick="go('${c[3]}')">روح للسكشن ➜</button>`:''}${dn?`<p>✓ اتعملت ${dn}</p>`:`<br><button class="btn" onclick="doneCh()">I did it! ✓</button>`}<div class="msg">${S.cm}</div></div><div style="text-align:center"><button class="btn alt" onclick="pickCh(${av});render()">تحدي تاني 🎲</button><p class="sub" style="font-size:.85rem">كل التحديات اختيارية، ومفيش أي ضغط ❤️</p></div>`}
+function doneCh(){const c=CH[S.cc];if(S.cd[c[0]])return;S.cd[c[0]]=new Date().toLocaleString('ar-EG');burst();toast(pick('ok',OK));save();render()}
+// ===== Talking-Tom style baby =====
+function say(w){try{if(mute)return;const u=new SpeechSynthesisUtterance(w);u.lang='ar-EG';u.pitch=2;u.rate=1.1;speechSynthesis.speak(u)}catch(e){}}
+function poke(e){const b=S.baby,k=b.nick||b.name;if(b.asleep)return;S.n++;const r=$('#bb').getBoundingClientRect(),y=(e.clientY-r.top)/r.height;
+ if(y<.4){coo();bmood='calm';bmsg=pick('ph',['اه كده! '+k+' بيحب التمسيد 🥰','مين البيبي الحلو ده؟ ❤️','Aww, '+k+' بيقولك شكرًا 🥹'])}
+ else if(y<.75){if(Math.random()<.5){giggle();bmood='laugh';bmsg=pick('pb',['هههه دغدغة! 😂','Tickle tickle! '+k+' مش قادر 🤭'])}else{tn(110,.3,'sawtooth',0,.06,70);setTimeout(giggle,400);bmood='laugh';bmsg=k+' عمل تجشؤ 😂 بالهنا والشفا!'}}
+ else{giggle();setTimeout(clap,500);bmood='laugh';bmsg=pick('pf',[k+' بيتدغدغ في رجله! 🦶😂','شطور يا بابا البيبي 😂'])}
+ if(Math.random()<.35)setTimeout(()=>say(R(['ماما','بابا','حبيبي','هههه','عايز ألعب'])),500);
+ save();render();const bb=$('#bb');bb.classList.add('jig');setTimeout(()=>bb&&bb.classList.remove('jig'),600)}
+async function echo(){if(S.baby.asleep){toast('البيبي نايم 😴');return}try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st),ch=[];mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());const a=new Audio(URL.createObjectURL(new Blob(ch)));a.preservesPitch=a.mozPreservesPitch=a.webkitPreservesPitch=false;a.playbackRate=1.7;bmood='laugh';bmsg='البيبي بيكرر كلامك! 😂';render();a.play()};toast('🎤 اتكلم… (3 ثواني)');mr.start();setTimeout(()=>mr.stop(),3000)}catch(e){toast('الميكروفون مش متاح هنا 🥹 لازم تسمحي بيه من المتصفح')}}
+setInterval(()=>{const b=$('#bb');if(!b||view!=='baby'||(S.baby&&S.baby.asleep))return;bx=14+Math.random()*72;b.style.left=bx+'%';b.classList.add('walk');setTimeout(()=>b.classList.remove('walk'),1200)},7000);
+// ===== 4 new games =====
+GM.push(['whack','Whack-a-Bear','🐻','mt',4],['simon','Simon Says','🎹','pk',5],['ttt','Tic-Tac-Toe','❌','bl',5],['bird','Happy Bird','🐥','lv',6]);
+['whack','simon','ttt','bird'].forEach(k=>S.lv[k]=S.lv[k]||1);
+function startG(id){if(!['whack','simon','ttt','bird'].includes(id))return startG0(id);clearInterval(G&&G.iv);const l=S.lv[id];
+ if(id==='whack')G={id,s:0,k:0,tg:6+l*3,t:20,up:null};
+ else if(id==='simon')G={id,seq:Array.from({length:Math.min(2+l,12)},()=>Math.floor(Math.random()*4)),pos:0};
+ else if(id==='ttt')G={id,b:Array(9).fill(null)};
+ else G={id,y:40,v:0,k:0,s:0,tg:3+l*2,ps:[]};
+ render();if(id==='whack')runWhack();if(id==='simon')showSeq();if(id==='bird')runBird()}
+function whackV(){return `<h2>Whack-a-Bear 🐻 · Level ${S.lv.whack}</h2><p class="sub">امسك ${G.tg} — Score <span id="ws">0</span> · ⏱ <span id="wt">${G.t}</span></p><div class="mem" style="grid-template-columns:repeat(3,1fr)">${[...Array(9)].map((_,i)=>`<button class="mc" id="h${i}" onclick="whk(${i})"></button>`).join('')}</div>`}
+function runWhack(){const g=G;g.iv=setInterval(()=>{if(G!==g){clearInterval(g.iv);return}g.k++;if(g.k%Math.max(4,10-S.lv.whack)===0){if(g.up!=null){const o=$('#h'+g.up);o&&(o.textContent='')}g.up=Math.floor(Math.random()*9);const e=$('#h'+g.up);e&&(e.textContent=R(['🐻','🐰','🐹']))}
+ if(g.k%10===0){g.t--;$('#wt')&&($('#wt').textContent=g.t);if(g.t<=0){clearInterval(g.iv);if(g.s>=g.tg)return win();g.done=1;g.fail=1;g.t='الوقت خلص ⏱️';g.m='قربت! جرب تاني ❤️';render()}}},100)}
+function whk(i){if(G.up===i){G.s++;$('#ws').textContent=G.s;$('#h'+i).textContent='💥';tn(700+G.s*30,.1,'square',0,.05);G.up=null}}
+const PC=['#ff9bbd','#9bd0ff','#b9e8b5','#ffe08a'],PF=[392,494,587,659];
+function simonV(){return `<h2>Simon Says 🎹 · Level ${S.lv.simon}</h2><p class="sub" id="sm">بص كويس واحفظ الترتيب…</p><div class="mem" style="grid-template-columns:repeat(2,1fr)">${PC.map((c,i)=>`<button class="mc" id="p${i}" style="background:${c};aspect-ratio:2" onclick="spad(${i})"></button>`).join('')}</div>`}
+function lit(i){const e=$('#p'+i);if(!e)return;e.style.filter='brightness(.75) saturate(2)';e.style.transform='scale(.94)';tn(PF[i],.3,'triangle',0,.1);setTimeout(()=>{e.style.filter='';e.style.transform=''},300)}
+function showSeq(){const g=G;g.lock=1;g.pos=0;g.seq.forEach((p,i)=>setTimeout(()=>{if(G===g)lit(p)},700+i*600));setTimeout(()=>{if(G===g){g.lock=0;const m=$('#sm');m&&(m.textContent='دورك! 🎶')}},700+g.seq.length*600)}
+function spad(i){if(G.lock)return;lit(i);if(G.seq[G.pos]!==i){G.lock=1;G.done=1;G.fail=1;G.t='أوبس 🎶';G.m='اتلخبط شوية، عادي! جرب تاني ❤️';tn(200,.3,'sawtooth');return setTimeout(render,400)}G.pos++;if(G.pos>=G.seq.length){G.lock=1;setTimeout(win,400)}}
+const WL=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]],tw=(b,p)=>WL.some(l=>l.every(i=>b[i]===p));
+function tttV(){return `<h2>Tic-Tac-Toe ❌⭕ · Level ${S.lv.ttt}</h2><p class="sub">إنت ❌ — كمّل 3 ورا بعض وأنت بتكسب</p><div class="mem" style="grid-template-columns:repeat(3,1fr)">${G.b.map((x,i)=>`<button class="mc" style="font-size:2.4rem" onclick="tmove(${i})">${x||''}</button>`).join('')}</div>`}
+function tend(t){G.done=1;G.fail=1;G.t=t;G.m='جرب تاني، أكيد هتكسبه ❤️';render()}
+function tmove(i){if(G.b[i]||G.done)return;G.b[i]='❌';tn(600,.1);if(tw(G.b,'❌'))return win();if(G.b.every(x=>x))return tend('تعادل! 🤝');
+ const e=G.b.map((x,j)=>x?-1:j).filter(j=>j>=0);let m=null;if(S.lv.ttt>1)for(const p of['⭕','❌']){for(const j of e){const t=[...G.b];t[j]=p;if(tw(t,p)){m=j;break}}if(m!=null)break}
+ if(m==null)m=(S.lv.ttt>2&&!G.b[4])?4:R(e);G.b[m]='⭕';tn(420,.1);if(tw(G.b,'⭕'))return tend('الكمبيوتر كسب المرة دي 😂');if(G.b.every(x=>x))return tend('تعادل! 🤝');render()}
+function birdV(){return `<h2>Happy Bird 🐥 · Level ${S.lv.bird}</h2><p class="sub">دوس عشان تطير! عدّي ${G.tg} عمود — <span id="bs">0</span></p><div id="sky2" class="road" style="background:linear-gradient(#bde4ff,#e8f6ff);border:0" onclick="flap()"></div>`}
+function flap(){if(G&&G.id==='bird'&&!G.done){G.v=-3.2;tn(700,.06,'sine',0,.04)}}
+function runBird(){const g=G;g.iv=setInterval(()=>{if(G!==g){clearInterval(g.iv);return}g.k++;g.v+=.22;g.y+=g.v;g.ps.forEach(p=>p.x-=1.2+S.lv.bird*.05);if(g.k%55===0)g.ps.push({x:105,gap:18+Math.random()*40,c:0});g.ps=g.ps.filter(p=>p.x>-15);
+ for(const p of g.ps)if(!p.c&&p.x<10){p.c=1;g.s++;$('#bs')&&($('#bs').textContent=g.s);tn(880,.1);if(g.s>=g.tg){clearInterval(g.iv);return setTimeout(win,200)}}
+ if(g.y<0||g.y>90||g.ps.some(p=>p.x<26&&p.x>2&&(g.y<p.gap||g.y+8>p.gap+34))){clearInterval(g.iv);g.done=1;g.fail=1;g.t='اتخبط 🐥';g.m='ولا يهمك، العصفورة كويسة! جرب تاني ❤️';tn(150,.4,'sawtooth');return render()}
+ const r=$('#sky2');if(r)r.innerHTML=g.ps.map(p=>`<i style="left:${p.x}%;top:0;height:${p.gap}%;width:12%;background:#7ac27a;border-radius:0 0 10px 10px"></i><i style="left:${p.x}%;top:${p.gap+34}%;bottom:0;width:12%;background:#7ac27a;border-radius:10px 10px 0 0"></i>`).join('')+`<i style="left:14%;top:${g.y}%;width:auto">🐥</i>`},40)}
+function render(){
+ if(S.baby&&S.baby.edit&&view==='baby'){S.baby.edit=0;const b=S.baby;$('#app').innerHTML=topbar()+setup();$('#fn').value=b.name;$('#fk').value=b.nick;$('#fb').value=b.bday;$('#fl').value=b.look;return}
+ const v={home:()=>home().replace('<div class="grid">',`<div class="msg">${pick('rl',RL)}</div><div class="grid">`),alone,jar,play,baby,silly,letters,surprise,wall,rain,hugs,chal}[view]||home;$('#app').innerHTML=topbar()+v();save()}
+function topbar(){return view==='home'?'':`<div class="top"><button class="btn alt" onclick="go('home')">🏠 Home</button></div>`}
+// ===== stories + secrets (v2) =====
+BUILT.push('story');NEED.story=2;
+const ST=[
+['اليوم اللي بدأ غلط وانتهى حلو ☀️',`كان عمر صاحي متأخر، والموبايل فصل شحن، وفوق ده كله اكتشف إنه نسي يسلم ورقة كان محتاجها في الجامعة.
+
+فضل طول الطريق متضايق، وكل ما تحصل حاجة صغيرة يقول: "هو النهارده ناقص إيه تاني؟"
+
+لما وصل، اكتشف إن المحاضرة اتأجلت، وإن عنده ساعة فاضية. قرر يروح يجيب قهوة من مكان قريب، وهناك قابل زميل قديم مكنش شافه من فترة.
+
+قعدوا يتكلموا ويضحكوا، والزميل حكاله عن فرصة تدريب كان بيدور على حد يرشحه ليها. عمر اهتم، وبعتله الـCV بعد ما رجع البيت.
+
+بعد كام يوم، جاله اتصال بخصوص مقابلة التدريب.
+
+افتكر اليوم اللي بدأه وهو مقتنع إنه أسوأ يوم في الأسبوع، وضحك لما اكتشف إنه كان بداية لحاجة مكنش عامل حسابه عليها.`,'مش كل يوم بيبدأ بطريقة حلوة لازم ينتهي بنفس الطريقة. ساعات أحلى الحاجات بتحصل وإنت مش عامل حسابك عليها.'],
+['القعدة اللي مكنتش في الخطة ☕',`كانت مريم راجعة من مشوار طويل، وكل اللي نفسها فيه إنها توصل البيت وتنام.
+
+لكن وهي ماشية، قابلت بنت كانت معاها في المدرسة. سلموا على بعض، واتفقوا يشربوا حاجة سريعة قبل ما كل واحدة تروح.
+
+القعدة اللي كانت المفروض عشر دقايق اتحولت لساعة ونص من الضحك والحكايات القديمة.
+
+افتكروا مواقف كانوا ناسيينها، وضحكوا على صور قديمة، واتكلموا عن أحلام كانوا بيخططوا ليها وهما أصغر.
+
+قبل ما يمشوا، قالت البنت: "عارفة؟ أنا كنت محتاجة القعدة دي من غير ما أعرف."
+
+مريم رجعت البيت وهي مبتسمة. كان يومها عادي جدًا، لكن لحظة بسيطة غيرت إحساسها بيه كله.
+
+قررت من وقتها إنها متخليش الانشغال ياخد منها كل المساحات الصغيرة اللي ممكن تبقى جميلة.`,'مش لازم تخطط لكل لحظة حلوة. أحيانًا أجمل الذكريات بتبدأ بـ«إزيك؟ عاملة إيه؟».'],
+['موهبة بالصدفة 😂',`كان يوسف دايمًا مقتنع إنه شخص عادي جدًا، مفيش عنده موهبة مميزة.
+
+في يوم، أصحابه قرروا يعملوا مسابقة طبخ بسيطة في البيت. كل واحد هيعمل حاجة، ويوسف دخل المسابقة لمجرد الهزار.
+
+قرر يعمل ساندويتش غريب بمكونات محدش كان متوقع إنها تركب على بعض.
+
+أصحابه أول ما شافوه ضحكوا وقالوا: "إنت بتطبخ ولا بتجرب اختراع جديد؟"
+
+لكن أول واحد داقه سكت شوية، وبعدها قال: "استنى... هو ده حلو فعلًا!"
+
+بدأ الباقيين يجربوا، وفي الآخر كلهم طلبوا منه يعمل واحد تاني.
+
+يوسف فضل يضحك ويقول: "أنا كده اكتشفت موهبتي أخيرًا؟"
+
+ومن يومها بقى مسؤول الساندويتشات في كل تجمع، وأصحابه كل ما يقابلوه يسألوه عن الاختراع الجديد.`,'مش لازم تعرف كل حاجة إنت شاطر فيها من البداية. أحيانًا التجربة والهزار والمحاولة بيكشفوا جوانب حلوة فينا مكانتش على بالنا.']];
+let si=-1;
+function story(){return `<h2>A Little Story for You 📖</h2><div class="grid">${ST.map((s,i)=>`<button class="tile" style="background:var(--${['pk','lv','bl','mt'][i%4]})" onclick="si=${i};snd(620,.2);render()"><span class="i">${si===i?'📖':'📕'}</span>${s[0]}</button>`).join('')}</div>${si>=0?`<div class="card" style="font-size:1.12rem;line-height:2;animation:pop .5s"><h3>${ST[si][0]}</h3>${ST[si][1].split('\n\n').map(p=>`<p>${p}</p>`).join('')}<div class="msg" style="text-align:right"><b>خد بالك من دي ❤️</b><br>${ST[si][2]}</div></div>`:''}<p class="sub">${ST.length} حدوتة ✨</p>`}
+// ----- secrets -----
+const SE=[['A Little Reminder ❤️','pk','لو بقالك فترة بتجري ورا كل حاجة، أنا عايزة أفكرك بحاجة صغيرة: إنت مش متأخر عن أي حد. اشرب مية، وفرد ضهرك، وابتسم ولو نص ابتسامة. Deal? 😂'],
+['Something I Want You to Know','lv','عايزاك تعرف إن وجودك بيفرق. مش لأنك بتعمل حاجة كبيرة، لكن لأنك إنت كده، بطريقتك وهزارك وتفاصيلك. ومحدش مطلوب منه يبقى نسخة تانية من حد.'],
+['Open When You Need a Smile','bl','Breaking News 🚨 مصدر مطلع أكد إن حضرتك مسموحلك تضحك دلوقتي من غير ما حد يحاسبك. وزارة جميلة بتقولك: جرب كده، وإحنا هنقول إننا مشفناش حاجة 😂'],
+['You Matter More Than You Think','mt','فيه أيام الواحد بيحس فيها إنه مجرد واحد وسط الزحمة. بس فيه ناس بتلاحظ لما بتغيب، وبتفرح لما ترجع. وأنا واحدة منهم، ومش هتنازل عن الجملة دي.'],
+['A Little Thank You','pk','شكرًا إنك فتحت المكان ده وإنت مش مضطر. شكرًا على وقتك واهتمامك وكلامك اللي فرق معايا أكتر ما تتخيل. Thank you, really.'],
+['Something Special About You','lv','فيك حاجة غريبة بتخلي الواحد يرتاح وهو بيتكلم معاك من غير ما تحاول. ودي مش بتحصل مع أي حد. خد بالك منها، وبلاش تستهون بيها.'],
+['A Secret I’ve Been Keeping','bl','السر؟ كل رسالة هنا كتبتها وأنا بتخيل وشك وإنت بتقراها. وساعات كنت بغيّر الجملة خمس مرات عشان تطلع بالشكل اللي يضحكك مش اللي يزعلك ✨']];
+const LP=['في حاجة بقالي فترة عايزة أقولهالك، ويمكن دي أنسب طريقة وأحلى مكان أقدر أقولهالك فيه.',
+'الحقيقة إنك بقيت شخص مميز بالنسبالي أكتر ما تتخيل. وممكن تكون مدة معرفتنا مش طويلة أوي، بس الغريب إنك في الوقت ده قدرت تحرك جوايا حاجة محدش عرف يوصلها قبل كده.',
+'مش عارفة إمتى بالظبط الموضوع بدأ، ولا إمتى لقيت نفسي بقيت مهتمة بيك بالشكل ده، بس لقيت نفسي بحب وجودك، وبحب أعرف أخبارك، وبفرح لما تكون مبسوط، وحتى أبسط التفاصيل اللي ممكن تكون عادية بالنسبالك بقت بالنسبالي ليها معنى مختلف.',
+'يمكن اهتمامك بيا مكنش دايمًا بنفس الدرجة، ويمكن أنا كنت بحس وأهتم أكتر، بس عمري ما حبيت أحسب المشاعر بالطريقة دي. أنا مش بقولك ده عشان ألومك على حاجة، أنا بس عايزاك تعرف إن إحساسي ناحيتك كان حقيقي، وإن وجودك فعلًا فرق معايا.',
+'يمكن أنا مش عارفة إنت شايفني إزاي، ولا إيه اللي ممكن يحصل بعد كده، بس الحقيقة إن جوايا جزء بيتمنى إن الحكاية دي يكون ليها فرصة تكمل. نفسي في يوم نبص ورا ونفتكر إن كل ده كان مجرد بداية لحاجة حلوة بينا، وإن يبقى لينا فرصة نتعرف على بعض أكتر ونعيش تفاصيل أكتر سوا.',
+'أنا مش بطلب منك وعد، ولا مستنية منك قرار، ومش عايزاك تحس إن لازم ترد عليا بنفس مشاعري. أنا بس مش حابة أفضل مخبية حاجة بالشكل ده، خصوصًا إنك بقيت شخص له مكانة مختلفة عندي.',
+'وعشان كده عملتلك المكان الصغير ده. يمكن مش هقدر أغيّر كل حاجة مضايقاك، ولا أخلي كل أيامك حلوة، بس كنت عايزة أعمل حاجة تقدر ترجع لها في أي وقت، تلاقي فيها شوية ضحك وراحة واهتمام، وتفتكر إن فيه حد فكر فيك وحب يعملك حاجة مخصوص.',
+'وفي وسط كل ده، فيه حقيقة واحدة كنت عايزة أوصلهالك من البداية...',
+'<b>أنا بحبك. ❤️</b>',
+'بحب وجودك، وبحب تفاصيلك، وبحب إنك قدرت تحرك جوايا إحساس مكنتش متخيلة إني ممكن أحسه بالشكل ده.',
+'مش عارفة المستقبل مخبيلنا إيه، بس لو فيه فرصة إننا نكون جزء من حياة بعض بشكل أكبر، فأنا أتمنى ده بجد.',
+'ولو فيه حاجة واحدة نفسي تخرج بيها من الرسالة دي، فهي إنك تعرف إنك كنت وما زلت شخص مميز بالنسبالي، وإن مشاعري ناحيتك كانت من أجمل الحاجات اللي حصلتلي.',
+'<span style="direction:ltr;display:block;text-align:left">I genuinely hope life treats you kindly, and I hope you find all the happiness you deserve.</span>',
+'<span style="direction:ltr;display:block;text-align:left">With love,<br>Gamilla ❤️</span>'];
+let sec='box',sei=-1;
+const envN=()=>(S.env||[]).length;
+function openE(i){S.env=[...new Set([...(S.env||[]),i])];sei=i;snd(620,.2);burst('💌');save();render()}
+function openFin(){sec='pre';snd(520,.4);render();setTimeout(()=>{if(sec==='pre'){sec='letter';S.fin=1;save();render();window.scrollTo(0,0)}},4800)}
+function secTile(){const o=count()>=12;return `<button class="tile ${o&&S.su?'fin':''}" style="background:var(--lv)" onclick="sec='box';go('secret')"><span class="i">${o?'🔓':'🔐'}</span>The Secrets I Kept for You<small>${o?'مستنياك ❤️':'بعد ما تكتشف كل حاجة ❤️'}</small></button>`}
+function secV(){const n=count();
+ if(n<12)return `<div class="card" style="text-align:center;direction:ltr"><div class="bob" style="font-size:6rem">🔒</div><h2>The Secrets I Kept for You ❤️</h2><p>There’s something waiting for you here... but first, explore every little corner of this world. ❤️</p><div class="bar"><i style="width:${n/12*100}%"></i></div><p>${n} out of 12 little worlds discovered ✨</p></div>`;
+ if(!S.su)return `<div class="card cert" style="text-align:center;direction:ltr;animation:pop .8s"><div class="bob" style="font-size:5rem">🔓💌</div><p style="font-size:1.2rem">You’ve explored every little corner of this world... and now it’s time to discover the little secrets I’ve hidden for you. ❤️</p><button class="btn" onclick="S.su=1;save();burst('💌');render()">Open the mailbox 💌</button></div>`;
+ if(sec!=='box'&&envN()<7)sec='box';
+ if(sec==='pre')return `<div class="card cert" style="text-align:center;direction:ltr;margin-top:20vh;animation:pop 1s"><div class="bob" style="font-size:3rem">💗</div><p style="font-size:1.25rem" class="hw">You’ve found every little secret I’ve hidden for you... but there’s one thing I haven’t told you yet.</p></div>`;
+ if(sec==='letter'){const hs=[...Array(8)].map((_,i)=>`<span class="hh" style="left:${i*12+4}%;animation-delay:${i*1.1}s">❤️</span>`).join('');
+  const d=i=>`style="animation-delay:${i*2.1}s"`,n2=LP.length;
+  return `<div class="lt">${hs}<div class="in">${LP.map((p,i)=>`<p ${d(i)}>${p}</p>`).join('')}<hr style="opacity:.3"><p ${d(n2)} style="text-align:center;animation-delay:${n2*2.1}s">I just wanted you to know. ❤️</p><p style="text-align:center;direction:ltr;animation-delay:${(n2+1)*2.1}s">Whatever happens, I’m glad you exist.</p><p style="text-align:center;direction:ltr;animation-delay:${(n2+2)*2.1}s">Made with love, just for you.<br><b>Gamilla ❤️</b></p><p style="text-align:center;animation-delay:${(n2+3)*2.1}s"><button class="btn" onclick="sec='box';go('home')">🏠 ارجع للموقع</button></p></div></div>`}
+ const all=envN()>=7;
+ return `<h2>The Secrets I Kept for You ❤️</h2><p class="sub">Eight little envelopes. Open them in any order you like.</p><div class="grid">${SE.map((e,i)=>`<button class="tile" style="background:var(--${e[1]})" onclick="openE(${i})"><span class="i">${(S.env||[]).includes(i)?'💌':'✉️'}</span>${e[0]}<small>${(S.env||[]).includes(i)?'اتفتحت ✓':'✨'}</small></button>`).join('')}<button class="tile ${all?'fin':''}" style="background:var(--lv)" ${all?'onclick="openFin()"':'disabled'}><span class="i">${all?'💗':'🔒'}</span><span class="hw" style="font-size:1.2rem">One Last Thing...</span><small>${all?'افتحها ❤️':'افتح الباقي الأول'}</small></button></div>${sei>=0&&sei<7?`<div class="card" style="font-size:1.12rem;line-height:2;animation:pop .5s"><b>${SE[sei][0]}</b><p>${SE[sei][2]}</p>— جميلة ❤️</div>`:''}`}
+function render(){
+ if(S.baby&&S.baby.edit&&view==='baby'){S.baby.edit=0;const b=S.baby;$('#app').innerHTML=topbar()+setup();$('#fn').value=b.name;$('#fk').value=b.nick;$('#fb').value=b.bday;$('#fl').value=b.look;return}
+ const v={home:()=>home().replace('<div class="grid">',`<div class="msg">${pick('rl',RL)}</div><div class="grid">`).replace(/<button class="tile"[^>]*disabled><span class="i">🔐<\/span>The Secrets[\s\S]*?<\/button>/,secTile()),alone,jar,play,baby,silly,letters,surprise,wall,rain,hugs,chal,story,secret:secV}[view]||home;$('#app').innerHTML=topbar()+v();save()}
+
+// ===== 12 more stories =====
+ST.push(
+['اللي كان فاكر نفسه متأخر 🐢',`قعد نادر في البلكونة بعد فرح صاحبه التالت في الشهر، وحس إن كل الناس سبقوه: ده اتجوز، وده اشترى عربية، وده سافر.
+
+فتح الدرج يدور على شاحن، فلقى ورقة قديمة كتب فيها من تلات سنين: "نفسي أتعلم إنجليزي كويس، وأغير شغلي، وأسافر مرة لوحدي."
+
+قعد يبص عليها ويضحك.
+
+إنجليزي؟ هو بقاله سنة بيتفرج على أفلام من غير ترجمة. شغل؟ ده هو اللي بيدرب الموظفين الجداد دلوقتي. وسفر؟ صور الإسكندرية لسه على موبايله.
+
+قال لنفسه بصوت عالي: "هو أنا كنت ماشي وبعدين اتنسيت وأنا ماشي؟"
+
+كتب تحت الورقة القديمة هدف جديد، وحط علامة صح جنب اللي خلص، ورجّعها مكانها.
+
+وفي الفرح الجاي، لما حد سأله "وإنت هتفرحنا إمتى؟"، ابتسم وقال: "لما أخلص شوية أحلام الأول، وهبلغك".`,'قبل ما تقارن نفسك بالناس، ارجع بص على نفسك من تلات سنين. هتلاقي إنك ماشي أكتر ما كنت فاكر.'],
+['الرفض اللي فتح شباك 🪟',`خرجت سلمى من المقابلة وهي حاسة إنها اتكلمت أكتر من اللازم وبوظت كل حاجة.
+
+بعد يومين وصلها إيميل: "شكرًا على وقتك، للأسف مش هنقدر نكمل معاكي في الوظيفة دي."
+
+قعدت تبص للشاشة شوية، وبعدين قفلت الموبايل وراحت عملت لنفسها مكرونة بشاميل، لأن اليوم ده كان محتاج بشاميل.
+
+تاني يوم الصبح، جالها إيميل جديد من نفس الشركة. مدير في قسم تاني كتب: "حضرتك اتكلمتي في المقابلة عن مشروع التصميم اللي عملتيه، وإحنا بندور على حد زيك بالظبط. ممكن نتكلم؟"
+
+سلمى قرت الرسالة تلات مرات.
+
+اكتشفت إن الوظيفة اللي اترفضت منها مكانتش بتاعتها أصلًا، لكنها كانت الباب اللي لازم تخبط عليه عشان توصل للباب الصح.
+
+ولحد النهارده، كل ما حد يقولها "فاكرة إنك اترفضتي؟" تضحك وتقول: "أنا اتحولت، مش اترفضت."`,'مش كل لأ نهاية. ساعات بتبقى بس طريقة إن الحياة بتوجهك لباب أنسب ليك.'],
+['كوباية الشاي اللي اتدفعت ☕',`دخل مهند الكافيه الصغير وهو مرهق، وطلب شاي بالنعناع وقعد في الركن.
+
+لما جه يدفع، اكتشف إنه نسي محفظته في البيت. حس بحرارة في وشه، ووقف قدام الكاشير يتمتم: "أنا آسف جدًا، هنزل أجيبها وأرجع."
+
+قبل ما الكاشير يرد، قال راجل كبير واقف وراه: "سيب يا ابني، الشاي عليا. زمان حصلي كده."
+
+مهند حاول يرفض، لكن الراجل ابتسم وهو ماشي وقال: "لما تقدر، ادفعها لحد تاني."
+
+قعد مهند يشرب الشاي وهو حاسس إنه أحلى شاي شربه في حياته.
+
+بعد أسبوع، لقى بنت واقفة قدامه في طابور المخبز ومعاها فلوس ناقصة جنيهين. من غير ما يفكر، مد إيده وقال للبياع: "حسابها عليا."
+
+وهو ماشي، فضل مبتسم طول الطريق لحد البيت.`,'اللطف مش بيخلص لما بتدّيه. بيمشي من إيد لإيد، ويرجعلك في وقت مش متوقعه.'],
+['الرسالة اللي راحت غلط 📱',`كتبت ندى رسالة على الواتس لصاحبتها ريم: "جبتلك السندوتشات اللي طلبتيها، هستناكي تحت الكلية."
+
+بعد دقيقة، جاها رد: "أنا آسف، بس أنا مش ريم 😅 لكن لو فيه سندوتش زيادة أنا مش هرفضه."
+
+ندى بصت على الرقم واكتشفت إنها غلطت في رقم واحد.
+
+ضحكت جامد، وكتبت: "آسفة جدًا! تحب أعتبرك ريم لحد ما أوصل؟"
+
+رد عليها: "منصبي الجديد مش وحش. أنا اسمي طارق، ومدير ريم المؤقت."
+
+فضلوا يتبادلوا رسايل مضحكة لحد ما وصلت ندى الكلية. ولما ريم شافتها، لقتها بتضحك على الموبايل.
+
+بعد أسبوع، كانت ندى بتبعت لطارق صورة سندوتش وكتبت: "ده نصيبك، عشان تفتكرني".
+
+ومن يومها بقى عندها صاحب جديد، وريم بتقولها كل ما تشوفها: "إنتي أكتر واحدة ممكن تغلطي في رقم وتطلعي منه بصاحب".`,'مش كل غلطة بتبوظ يومك. ساعات بتفتحلك باب صداقة ما كنتش بتدور عليها.'],
+['الطين اللي اتكسر 🏺',`كانت مها بتتفرج على فيديوهات الفخار من شهور، لكن كل ما تفكر تسجل في ورشة تقول: "هتحرج، وهبقى أسوأ واحدة هناك."
+
+في الآخر، قررت تروح تجرب أول حصة، وهي ماسكة الشنطة بإيدين بتترعش.
+
+قعدت قدام دولاب الفخار، والمدرسة قالتلها: "سيبي إيدك براحة وخليها تتحرك مع الطين."
+
+مها حطت إيدها... والطين اتهد وطلع شكل غريب جدًا، زي كوباية بتتخانق مع نفسها.
+
+ضحكت، وضحك اللي حواليها معاها، مش عليها. وحدة من البنات قالتلها: "أول مرة عندي كانت أوحش بكتير."
+
+في آخر الحصة، مها خدت كوباية مايلة شوية، لونها أزرق مش متساوي، وحطتها في شنطتها كأنها كنز.
+
+لما رجعت البيت، شربت فيها شاي، وحست إنه أحلى من أي كوباية شربت فيها قبل كده، لأنها بتاعتها هي.`,'اللي بيخوفك أوي، ساعات بيطلع أحلى مما كنت متخيل. بس لازم تدوس الخطوة الأولى.'],
+['القميص اللي اتحفظ للمناسبة 👔',`عند أحمد قميص أنيق اشتراه من سنتين، وبيقول عنه: "ده للمناسبة الكبيرة."
+
+وعنده علبة شوكولاتة فاخرة محطوطة على الرف، وفنجان قهوة حلو متحوط في الدولاب: "مش دلوقتي، لما أحتاجه."
+
+في يوم، وهو بيرتب أوضته، فتح علبة الشوكولاتة واكتشف إن تاريخ صلاحيتها خلص من شهرين.
+
+قعد على السرير يضحك: "يعني المناسبة الكبيرة جت واتلغت وأنا مش واخد بالي؟"
+
+نزل المطبخ، طلع الفنجان الحلو، عمل قهوة، ولبس القميص وراح يقعد في البلكونة كأنه رايح مناسبة.
+
+جارته عدت من تحت وبصتله: "إنت رايح فين شيك كده؟"
+
+رد وهو بيضحك: "رايح أقعد في بلكونتي. المناسبة الكبيرة النهارده هي إني موجود."
+
+ومن يومها بقى بيلبس القميص كل أسبوع من غير أي سبب.`,'السعادة مش محتاجة مناسبة كبيرة. ممكن تبدأ من فنجان قهوة وقميص حلو في يوم عادي.'],
+['السباق اللي مكانش على ساعتي 🏃‍♀️',`سجلت ملك في سباق جري صغير، 5 كيلو بس، لأنها كانت عايزة تجرب حاجة جديدة.
+
+أول ما بدأ السباق، الكل اتخطاها: ناس لابسة أحذية احترافية، وناس بتجري كأن تحت رجليها عجل.
+
+ملك قعدت تفكر: "أنا أبطأ واحدة هنا."
+
+لكن في نص الطريق، سمعت بنت صغيرة واقفة على جنب بتشجع وبتقول: "برافو يا طنط! إنتي بتجري بسرعتك وده حلو!"
+
+ملك ضحكت، وحست إن الجملة دي لمست حاجة جواها. بدأت تبطل تبص على اللي قدامها، وتسمع نفسها وهي بتتنفس، وتشوف الشجر اللي على الجنب.
+
+وصلت لخط النهاية بعد معظم الناس، لكن ابتسامتها كانت أكبر من أي ميدالية.
+
+خدت ميدالية المشاركة، وفضلت تبص عليها طول الطريق للبيت كأنها كأس العالم.`,'إنت مش في سباق مع حد. إنت ماشي في طريقك وبسرعتك، والوصول نفسه إنجاز.'],
+['الأغنية اللي اتعلمتها 🎸',`في آخر السنة، كتبت نرمين على ورقة صغيرة: "هعزف أغنية واحدة على الجيتار قبل ما السنة تخلص."
+
+كان الجيتار واقف في ركن الأوضة بقاله سنين، عليه تراب كأنه اتقاعد.
+
+أول يوم، صوابعها وجعتها وصوت الأوتار كان مزعج. تاني يوم ضحكت على نفسها. تالت يوم كانت هتبطل.
+
+لكن الورقة كانت قدامها، فقالت لنفسها: "عشر دقايق بس."
+
+كل يوم عشر دقايق، لحد ما الصوت بدأ يبقى حلو. بعد شهرين عزفت أول مقطع. بعد تلاتة، الأغنية كلها.
+
+في عيد ميلاد صاحبتها، قالتلها: "عندي مفاجأة."
+
+عزفت الأغنية وسط ضحك وتصفيق، وصاحبتها دمعت من الفرحة.
+
+بعد الحفلة، رجعت نرمين وشطبت على الورقة القديمة، وكتبت تحتها: "الأغنية التانية".`,'وعد صغير تحافظ عليه لنفسك بيعلمك إنك تقدر تعتمد على نفسك.'],
+['الطلب اللي كنت خايفة منه 🤝',`كانت رنا غرقانة في شغل مش فاهماه، والتسليم بعد يومين.
+
+فضلت قاعدة ساعات قدام الشاشة، وكل ما تفكر تسأل حد تقول: "هيفتكروني مش كفء."
+
+في الآخر زهقت، وراحت لزميلتها هدى وقالتلها بتوتر: "ممكن أسألك على حاجة؟ أنا مش فاهمة الجزء ده."
+
+هدى بصتلها وابتسمت: "كنت مستنياكي تسألي من الأسبوع اللي فات! أنا عملته مرتين قبل كده."
+
+قعدوا مع بعض عشر دقايق بس، ورنا فهمت كل حاجة.
+
+وهي راجعة مكتبها، ضحكت على نفسها: "يعني الموضوع ده وجعلي دماغي أسبوع وحله عشر دقايق؟"
+
+من يومها بقت تسأل وتساعد غيرها. واكتشفت إن الشغل بيخف لما نشيله مع بعض.`,'طلب المساعدة مش ضعف. ده ذكاء، وبيوفر عليك وقت وتعب أكتر مما تتخيل.'],
+['الميكروباص اللي غلط 🚌',`ركب عمرو ميكروباص وهو مشغول في موبايله، ولما رفع راسه اكتشف إنه ماشي في طريق مش طريقه.
+
+نزل في منطقة مش عارفها، ووقف يضحك على نفسه: "برافو يا عمرو، أول واحد يتوه في مدينته."
+
+قرر يمشي شوية قبل ما يرجع. على ناصية الشارع، شم ريحة عيش بلدي طازة طالعة من فرن قديم. اشترى رغيف سخن وقعد على الرصيف ياكله.
+
+كمل مشي لحد ما وصل لكورنيش صغير مش بتاع سياح. الشمس كانت بتغرب، والسما لونها برتقالي وبمبي.
+
+قعد على السور يتفرج، وافتكر إنه من شهور ما قعدش كده من غير ما يبص على الموبايل.
+
+لما رجع البيت متأخر، أمه سألته: "كنت فين؟"
+
+ضحك وقال: "كنت تايه... بس تيهة حلوة."`,'ساعات الطريق الغلط بيوصلك لحاجة حلوة ما كنتش هتشوفها لو فضلت ماشي على الخطة.'],
+['ورقة لاصقة صغيرة 💛',`في أول يوم للزميلة الجديدة في المكتب، لاحظت ياسمين إنها قاعدة ساكتة ووشها قلقان.
+
+ياسمين كان يومها تقيل، لكنها حبت تعمل حاجة صغيرة. كتبت على ورقة لاصقة صفرا: "يومك هيبقى أحلى مما تتخيلي 💛"، ولزقتها على كوباية القهوة من غير ما تقول حاجة.
+
+الزميلة لما شافتها، بصت حواليها، وبعدين ابتسمت ابتسامة أول مرة تظهر.
+
+بعد ساعة، لقت ياسمين ورقة على مكتبها: "شكرًا. كنت محتاجة ده. اسمي رغد، ممكن نشرب قهوة سوا؟"
+
+شربوا القهوة وضحكوا كتير. وياسمين اكتشفت إن يومها التقيل خف من غير ما تحس.
+
+في آخر اليوم، رجعت البيت وهي حاسة إن كلمة صغيرة رجعتلها أكتر مما اداتها.`,'لما بتفرّح حد، فرحتك بتزيد. اللطف دايمًا بيرجع لصاحبه.'],
+['أول ليلة في البيت الجديد 🏠',`دخل آدم الشقة الجديدة وهي فاضية تمامًا، مفيش غير كراتين مرصوصة وصدى صوته بيرجع من الحيطان.
+
+كان متوتر شوية. كل حاجة غريبة: الريحة، الإضاءة، حتى صوت الجيران من بعيد.
+
+قعد على الأرض في المطبخ، وعمل شاي في كوباية وحيدة لقاها في أول كرتونة.
+
+فتح الشباك، وشاف السما مليانة نجوم. قعد يبص عليها وفكر: "الحيطان دي هتتملي ذكريات. هنا هتغدى أمي لما تزورني، وهنا هستضيف أصحابي يلعبوا طاولة."
+
+حس بحماس صغير بيتسلل جواه.
+
+طلع من الكراتين صورة صغيرة بإطار خشب، وعلقها على أول مسمار دقه في الحيطة.
+
+بعد الشاي، فرش المرتبة على الأرض ونام وهو مبتسم، عارف إن بيته الجديد لسه فاضي، لكن أجمل الأيام لسه جاية.`,'البدايات الجديدة بتبقى فاضية، وده اللي بيدّيك فرصة تملاها بالحاجات اللي بتحبها.']
+);
+// ===== no-repeat deck picker: every message shows once before any repeats =====
+function pick(k,a){S.dk=S.dk||{};let d=S.dk[k];if(!d||d.n!==a.length||d.i>=d.o.length){const o=a.map((_,i)=>i).sort(()=>Math.random()-.5);if(d&&d.l!=null&&o.length>1&&o[0]===d.l)o.push(o.shift());d={n:a.length,o,i:0,l:d&&d.l};S.dk[k]=d}const x=d.o[d.i++];d.l=x;return a[x]}
+// ===== more messages: warm, funny, orders & court rulings =====
+SIL.push('حكمت المحكمة حضوريًا بإلزام المتهم بشرب كوباية مية فورًا، والابتسام لمدة لا تقل عن 5 ثواني. الحكم نهائي وغير قابل للطعن ⚖️😂','بعد المداولة: ثبت للمحكمة إنك بتفكر أكتر من اللازم. الحكم: وجبة خفيفة + 10 دقايق من غير تفكير. رُفعت الجلسة ⚖️','قضية رقم 1: مواطن مكشر ضد السعادة. الحكم: البراءة، مع إلزامه بحضن افتراضي 🤍','أمر من جميلة: لو منمتش بدري النهارده، هظهرلك في الحلم وأقولك قوم نام بصوت عالي 😂','لو متضحكش دلوقتي هحطك في المعمل بدل الفار اللي بجرب عليه، وهطلع آخر صبري عليك 🧪😂','طلب رسمي: اضحك دلوقتي عشان أبقى مرتاحة ومتطمنة عليك 😂❤️','حكمت المحكمة غيابيًا على كل الهموم اللي في دماغك بالإخلاء الفوري. الإخلاء من النهارده ⚖️','قرار وزاري: يُمنع منعًا باتًا قول إنك متأخر في الحياة. المخالف هيتحمل ضحكة إجبارية 😂','Breaking News 🚨 تم القبض على الحزن وهو بيحاول يتسلل، والتحقيق مستمر. المطلوب منك: كوباية حاجة سخنة.','لو بصيت في المراية النهارده وشفت إنسان شاطر، فده مش خطأ في المراية 😂','تنبيه من وزارة جميلة: لو قلت مفيش حاجة حلوة النهارده، هنضطر نجيبلك بطريق يبصلك لحد ما تضحك 🐧','حكمت المحكمة بتخصيص 5 دقايق راحة إجبارية لحضرتك، تحت إشراف جميلة شخصيًا ⚖️❤️','اعتراف رسمي: جميلة بتحب لما تكون مبسوط أكتر من الشوكولاتة. ودي حاجة كبيرة أوي 🍫😂','قاضي الدنيا بيقولك: أنا شايف إنك محتاج أجازة قصيرة من التفكير. الأجازة مدفوعة الأجر 😂');
+ALONE.push('متشيلش كل حاجة جواك. فيه حد تحكيله، ومستنيك، ودايمًا جنبك ❤️','لو الدنيا تقلت، احكي لأي حد بتثق فيه. مش لازم تشيل كل حاجة بنفسك.','مش لازم تكون تمام عشان تستاهل الاهتمام. إنت تستاهل حتى وإنت تعبان.','Take a deep breath. Whatever it is, it doesn’t have to be solved right this second.','لو حسيت إنك لوحدك، افتكر إن فيه ناس بتتمنالك الخير أكتر ما تتخيل.','مش لازم تشرح تعبك بالكلام. كفاية إنك تعرف إن فيه حد فاهم إن عندك أيام تقيلة.','فاكر آخر مرة عدّيت يوم صعب؟ عدّيته. والمرة دي هتعديه برضه، بس مش لوحدك.','أنا هنا، حتى لو بسيطة، وحتى لو مش بتتكلم. المهم إنك تعرف إنك مش لوحدك.','إنت مش عبء على حد. ده اللي تعبك بيقولهولك، لكنه مش الحقيقة.','Be gentle with yourself today. You’re doing more than you think.','خد وقتك. محدش بيستعجلك، والدنيا مش هتهرب.','فيه حد بيدعيلك بالخير من غير ما تعرف 🤍');
+JAR.push('عايزاك تضحك عشان أبقى مطمنة عليك 😂','فيه حد فرحان إنك لسه هنا ❤️','أنا مصدقة فيك حتى لما إنت مش مصدق نفسك.','النهارده عدّي بالراحة، وبكرة هنبقى أقوى.','لو الدنيا زحمة، خد خطوة لورا وخد نفس.','تعبك ملوش علاقة بقيمتك، وإنت لسه ثمين جدًا.','اللي ماشي براحة بيوصل برضه، وبيستمتع بالطريق.','وجودك لوحده كفاية. مش لازم تعمل حاجة تثبت بيها نفسك.','سيب الهم شوية. هو هيستناك لو عايز، بس إنت مش مضطر تشيله النهارده.','جميلة بتقولك: لو مضحكتش دلوقتي هظهرلك في الحلم 😂');
+SUR.push('أمر رسمي: اشرب كوباية مية دلوقتي، ودي مش رجاء، دي أوامر 💧','حكمت المحكمة بإلزامك بحضن افتراضي من جميلة، والتنفيذ فوري 🤍⚖️','لو معملتش اللي قولتلك عليه النهارده هظهرلك في الحلم، إنت حر 😂','هديتك النهارده: عدم الشعور بالذنب لمدة 24 ساعة 🎁','لو ضحكت دلوقتي، هعتبر إنك عملت الواجب النهارده ❤️','مفاجأة: إنت مش لوحدك. بجد 🤍','النهارده خد استراحة 15 دقيقة من أي حاجة بتضغط عليك. دي أوامر مني 😂','أمر مباشر: افرد ضهرك، وارخي كتافك، واسمع أغنية بتحبها 🎧','فيه حد بيفكر فيك دلوقتي، وبيتمنالك يوم حلو ❤️','النهارده يوم مناسب تقول فيه لنفسك: أنا فخور بنفسي. جرب وشوف 🌷','قرار: النهارده ممنوع جلد الذات. اللي هيعمل كده هتتطبق عليه عقوبة وجبة حلو 😂','أنا هنا، ومستنياك ترجع بابتسامة. مهما حصل ❤️');
+RL.push('حكمت المحكمة: إنت شاطر. الحكم نهائي 😂','لو متضحكش هحطك في التجربة بدل الفار اللي بجرب عليه 🐭😂','متشيلش كل حاجة جواك، فيه حد مستنيك تحكيله ❤️','مش لازم تكون كويس طول الوقت. بس افتكر إنك مش لوحدك 🫂','اضحك عشان أبقى مرتاحة ومتطمنة عليك 😂','لو اتأخرت عن ابتسامة النهارده، هظهرلك في الحلم 😂','أمر رسمي: افرد ضهرك دلوقتي، ده أمر جميلة 😂','بتحاول؟ ده يكفي ❤️','حبيت أفكرك إنك مهم. وده مش حاجة أنا اخترعتها، ده واقع 🌷','أنا هنا، حتى لو مش بتتكلم 🤍','النهارده خد لنفسك وقت. ده مش رفاهية، ده حق ✨','مش لازم تنجز النهارده. بس لازم تتنفس.','جميلة بتقولك: سيب الدنيا النهارده، هتتدبر 🌤️','الابتسامة دي مش كتير عليك، جرب كده 😂');
+HUG.push('تعالى، حضن كبير، وبعدين نكمل 😂❤️','حضن من غير أسئلة ولا شروط 🤍','لو الدنيا ضايقتك، الحضن ده بيصلحها شوية.','Take this hug. No questions asked 🫂','جميلة بتحضنك بقلبها، ومعاك في أي وقت.','حضن لحد ما تقول كفاية، وأنا مش هقول كفاية قبلك 😂');
+LET.push(['Open when you can’t stop overthinking','وقّف دماغك دقيقتين. اتنفس. مفيش حاجة هتخلص النهارده بالتفكير. اشرب مية وخد استراحة، وبعدين نكمل ❤️'],['Open when you did something you’re proud of','برافو! جميلة فخورة بيك حتى لو الإنجاز صغير. فيه ناس كتير مش بتحاول أصلًا، وإنت بتحاول 🥹'],['Open when you feel tired of everything','مش لازم تكمل بنفس السرعة. ريّح شوية، ودلّع نفسك، وبعدين ارجع براحتك. أنا مستنياك ❤️'],['Open if you forget to smile','أمر رسمي: ابتسم الآن. لو مش قادر، افتكر وش بطريق متضايق. هتضحك، أنا واثقة 🐧😂']);
+ACT.feed.m.push('الأكل خلص؟ طب إنت كلت ولا بس بتأكله؟ 😂','{k} بيقولك: سيب حاجة ليا! 😂');
+ACT.play.m.push('{k} بيضحك لدرجة إنه نسي إنه جعان 😂','لو اللعب ده ليك، يبقى {k} محظوظ بيك ❤️');
+ACT.hug.m.push('{k} حاضنك وبيقولك: اهدى، كل حاجة هتعدي 🥹','الحضن اللي بتدّيه بيرجعلك أضعاف ❤️');
+ACT.bath.m.push('{k} بيقولك: الميه دافية بس الفقاقيع أحلى 🫧','حمام ده ولا مسبح؟ {k} فرحان جدًا 😂');
+ACT.sleep.m.push('نام يا {k}، وإنت كمان لما تحتاج، نام 🌙','تصبح على خير يا {k}، وأحلام حلوة ليك ولصاحبك ❤️');
+// ===== baby v2: hands-on =====
+const BCOL=['#ffc2da','#b9dcf7','#ffe08a','#b9e8b5','#d9ccf5'],HCOL=['#8a5a44','#3b2a2a','#e8c26a','#ff7aa8'],ACCS=['','🎀','👑','🧢','🥳','🌸'];
+const TOOLS={living:[['⚽','ball'],['🧸','teddy'],['🎈','balloon']],kitchen:[['🍼','feed'],['🍎','feed'],['🍌','feed'],['💧','water']],bath:[['🧼','soap'],['🚿','shower'],['🦆','duck']],bed:[['📖','story']],wd:[['🪮','comb']]};
+const TACT={feed:'feed',water:'water',story:'story'};
+let room2='living',bgame='',bgIv,bsc=0,foam=[],peekOn=false;
+function bface(mood){const b=S.baby;let s=face2(b.asleep?'sleep':mood,b.look);s=s.split(b.look==='girl'?'#ffc2da':'#b9dcf7').join(b.shirt).split('#8a5a44').join(b.hc);return s}
+function baby(){const b=S.baby;if(!b)return setup();if(b.cert)return certView();
+ b.shirt=b.shirt||(b.look==='girl'?BCOL[0]:BCOL[1]);b.hc=b.hc||HCOL[0];b.acc=b.acc||'';
+ const k=b.nick||b.name,t=new Date(),isBd=b.bday&&b.bday.slice(5)===String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+ const bars=[['h','شبعان 🍼'],['p','سعيد 😊'],['e','طاقة ⚡']].map(([x,l])=>`<div style="flex:1;min-width:90px"><small>${l}</small><div class="bar"><i id="st_${x}" style="width:${b.st[x]}%"></i></div></div>`).join('');
+ const TB=[...Object.keys(ROOMS).map(r=>[r,ROOMS[r][0],RU[r]]),['wd','👕 الدولاب',0],['games','🎮 ألعاب',3]];
+ const tabs=TB.map(([r,l,u])=>{const ok=S.n>=u;return `<button class="btn ${r===room2?'':'alt'}" ${ok?`onclick="room2='${r}';bgame='';render()"`:'disabled'}>${ok?l:'🔒'}</button>`}).join('');
+ const head=`<h2>Treat Your Baby Self 👶</h2>${isBd?`<div class="card cert"><div style="font-size:2.2rem">🎂🎈🎉</div><b>عيد ميلاد سعيد يا ${k}!</b><br>جميلة بتقولك: كل سنة وإنتوا طيبين، وهدية صغيرة 🎁 قبعة الاحتفال 🥳</div>`:''}<div style="text-align:center">${tabs}</div>`;
+ if(room2==='games')return head+gamesV(k);
+ const bgc=(room2==='wd'?ROOMS.living:ROOMS[room2])[1],dec=(room2==='wd'?ROOMS.living:ROOMS[room2])[2];
+ const tools=b.asleep?`<button class="btn" onclick="wake()">☀️ صحّيه</button>`:(TOOLS[room2]||[]).map(([e,a])=>`<button class="it" onpointerdown="bdrag(event,'${a}')">${e}</button>`).join('');
+ const wd=room2==='wd'?`<div class="card" style="text-align:center"><b>القميص</b><br>${BCOL.map(c=>`<button class="sw" style="background:${c}" onclick="setB('shirt','${c}')"></button>`).join('')}<br><b>الشعر</b><br>${HCOL.map(c=>`<button class="sw" style="background:${c}" onclick="setB('hc','${c}')"></button>`).join('')}<br><b>إكسسوار</b><br>${ACCS.map(a=>`<button class="ac" onclick="setB('acc','${a}')">${a||'✖️'}</button>`).join('')}</div>`:'';
+ const hint=b.asleep?'البيبي نايم 😴':{living:'اسحب الكورة أو الدبدوب أو البلونة ناحية البيبي 🧸',kitchen:'اسحب الأكل لحد بقّه، وهو يفضل ياكل 🍼',bath:'اسحب الصابونة وافركها عليه، وبعدين اسحب الدش ونضّفه 🚿',bed:'دوس على السرير عشان ينام، أو اسحب الحدوتة 📖',wd:'اختار هدومه وشعره، واسحب المشط وسرّحله 🪮'}[room2];
+ return head+`<div id="house" class="house" style="background:${bgc}" onclick="walkTo(event)"><div class="dec">${dec}</div>${room2==='bed'?`<div class="bedbig" onclick="event.stopPropagation();bedtime()">🛏️</div>`:''}
+ <div id="bb" class="bb2" style="left:${bx}%" onclick="event.stopPropagation();poke(event)"><div id="acc" class="acc">${b.acc}</div><div id="bf">${bface(bmood)}</div><div class="legs"><i></i><i></i></div></div>${foam.map(f=>`<span class="foam" style="left:${f[0]}%;top:${f[1]}%">🫧</span>`).join('')}</div>
+ <p class="sub" style="font-size:.9rem">${hint}</p><div class="items">${tools}</div>${wd}<div style="text-align:center"><button class="btn" onclick="echo()">🎤 قول حاجة للبيبي</button></div><div id="bm" class="msg">${bmsg||`أهلاً بيك! ${k} مستنيك 🥹`}</div>
+ <div class="card" style="display:flex;gap:8px;flex-wrap:wrap">${bars}</div>
+ <div style="text-align:center"><button class="btn alt" onclick="S.baby.cert=1;render()">📜 شهادة الميلاد</button><button class="btn alt" onclick="if(confirm('تعدلي بيانات البيبي؟')){S.baby.edit=1;render()}">⚙️ تعديل</button></div>`}
+function setB(k,v){S.baby[k]=v;save();snd(700,.1);render()}
+function bupd(){const b=S.baby;$('#bf')&&($('#bf').innerHTML=bface(bmood));$('#bm')&&($('#bm').textContent=bmsg);['h','p','e'].forEach(x=>{const e=$('#st_'+x);e&&(e.style.width=b.st[x]+'%')})}
+function act2(id){const a=ACT[id],b=S.baby;S.n++;for(const x in a.d)b.st[x]=clamp(b.st[x]+a.d[x]);bmood=a.mood;if(id==='sleep')b.asleep=1;
+ bmsg=pick('b'+id,a.m).replace(/\{n\}/g,b.name).replace(/\{k\}/g,b.nick||b.name);
+ if(Math.random()<.3)bmsg+=' — '+R(['Gamilla is proud of you!','جميلة فخورة بيك حتى لو مش واخد بالك من نفسك.','Don’t forget to take care of yourself too.']);
+ burst(id==='play'?'🧸':'❤️');babySound(id);const un=Object.entries(ACT).find(([i,x])=>x.u===S.n);if(un)setTimeout(()=>toast('Wait! There’s something new for you! ✨ '+un[1].l),600);
+ save();bupd();setTimeout(()=>{if(bmood!=='sleep'){bmood='happy';bupd()}},3500)}
+function bdrag(e,id){e.preventDefault();if(S.baby.asleep)return;const src=e.currentTarget,em=src.textContent,el=src.cloneNode(true);el.className='drag';document.body.appendChild(el);let n=0;
+ const hit=ev=>{const r=$('#bb').getBoundingClientRect();return ev.clientX>r.left-10&&ev.clientX<r.right+10&&ev.clientY>r.top-10&&ev.clientY<r.bottom+10};
+ const mv=ev=>{el.style.left=ev.clientX-24+'px';el.style.top=ev.clientY-24+'px';if(hit(ev))bover(id,ev,++n)};mv(e);
+ const up=ev=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);el.remove();if(hit(ev))bdrop(id,em);else toast('قرّبها من البيبي 😄')};
+ addEventListener('pointermove',mv);addEventListener('pointerup',up)}
+function bover(id,ev,n){const h=$('#house'),r=h.getBoundingClientRect(),br=$('#bb').getBoundingClientRect();
+ if(id==='soap'&&n%5===0&&foam.length<14){const f=[Math.max(2,(br.left+Math.random()*br.width-r.left)/r.width*100),(br.top+Math.random()*br.height*.9-r.top)/r.height*100];foam.push(f);h.insertAdjacentHTML('beforeend',`<span class="foam" style="left:${f[0]}%;top:${f[1]}%">🫧</span>`);tn(900,.05,'sine',0,.03);if(foam.length===6){bmood='laugh';bmsg='فقاقيع! '+(S.baby.nick||S.baby.name)+' بيضحك 🫧😂';bupd();giggle()}}
+ if(id==='shower'){h.insertAdjacentHTML('beforeend',`<span class="wd" style="left:${ev.clientX-r.left}px;top:${ev.clientY-r.top}px">💧</span>`);const l=h.lastChild;setTimeout(()=>l.remove(),700);if(n%4===0&&foam.length){foam.pop();const fs=h.querySelectorAll('.foam');fs.length&&fs[fs.length-1].remove();if(!foam.length){act2('bath');toast('نضيف وريحته حلوة! 🛁✨')}}}}
+function bdrop(id,em){const h=$('#house'),bb=$('#bb'),r=h.getBoundingClientRect(),br=bb.getBoundingClientRect(),cx=br.left+br.width/2-r.left,top=br.top-r.top;
+ const mk=css=>{h.insertAdjacentHTML('beforeend',`<span class="fly" style="${css}">${em}</span>`);return h.lastChild};
+ if(id==='feed'||id==='water'){const e=mk(`left:${cx-14}px;top:${top+br.height*.55}px`);if(id==='feed')munch();bmood='eat';bupd();[.8,.55,.3,0].forEach((s,i)=>setTimeout(()=>{s?e.style.transform='scale('+s+')':e.remove()},350+i*350));setTimeout(()=>act2(TACT[id]),1300)}
+ else if(id==='ball'||id==='duck'){const e=mk(`left:${cx+60}px;bottom:20px;animation:bnc .5s ease-in-out 5`);bx=Math.min(86,Math.max(14,(cx+60)/r.width*100));bb.style.left=bx+'%';bb.classList.add('walk');setTimeout(()=>{bb.classList.remove('walk');e.remove()},2600);setTimeout(()=>act2('play'),900)}
+ else if(id==='balloon'){const e=mk(`left:${cx+30}px;bottom:80px;animation:flo 2.6s ease-in forwards`);setTimeout(()=>e.remove(),2700);bb.classList.add('jig');setTimeout(()=>bb.classList.remove('jig'),600);act2('play')}
+ else if(id==='teddy'){const e=mk(`left:${cx-24}px;top:${top+br.height*.5}px;font-size:3.2rem`);setTimeout(()=>e.remove(),3200);act2('hug')}
+ else if(id==='comb'){S.baby.acc=R(['🎀','🌸','⭐']);$('#acc').textContent=S.baby.acc;act2('hug');bmsg='سرّحتله شعره، شكله حلو أوي! 🥰';bupd()}
+ else if(id==='story')act2('story');
+ else if(id==='soap')toast('افرك الصابونة على البيبي 🧼')}
+// baby's own games
+function gamesV(k){const back=`<div style="text-align:center"><button class="btn alt" onclick="bgame='';clearInterval(bgIv);render()">⬅️ ألعاب ${k}</button></div>`;
+ if(bgame==='bub'){setTimeout(bubStart,0);return `<h3 style="text-align:center">فقاقيع 🫧</h3><p class="sub">فرقع: <span id="bsc">${bsc}</span></p><div id="bubs" class="road" style="background:linear-gradient(#bde4ff,#e8f6ff);border:0"></div>${back}`}
+ if(bgame==='peek')return `<h3 style="text-align:center">كوكو سيتا 🙈</h3><div id="pk" style="text-align:center">${peekOn?'<div style="font-size:7rem">🙈</div>':bface(bmood)}</div><div id="bm" class="msg">${bmsg||'دوس واستخبّى!'}</div><div style="text-align:center"><button class="btn" onclick="peekDo()">اتخبّى 🙈</button></div>${back}`;
+ return `<h3 style="text-align:center">ألعاب ${k} 🎮</h3><div class="grid"><button class="tile" style="background:var(--bl)" onclick="bgame='bub';render()"><span class="i">🫧</span>فقاقيع</button><button class="tile" style="background:var(--pk)" onclick="bgame='peek';render()"><span class="i">🙈</span>كوكو سيتا</button></div>`}
+function bubStart(){clearInterval(bgIv);bgIv=setInterval(()=>{const c=$('#bubs');if(!c||view!=='baby'||room2!=='games'){clearInterval(bgIv);return}const b=document.createElement('button');b.textContent='🫧';b.className='st';b.style.cssText='left:'+Math.random()*85+'%;font-size:'+(2+Math.random()*1.6)+'rem;top:auto;bottom:-40px;animation:upb 4s linear forwards';b.onclick=()=>{bsc++;$('#bsc').textContent=bsc;tn(600+Math.random()*500,.1);b.remove()};c.appendChild(b);setTimeout(()=>b.remove(),4000)},600)}
+function peekDo(){if(peekOn)return;peekOn=true;$('#pk').innerHTML='<div style="font-size:7rem">🙈</div>';setTimeout(()=>{peekOn=false;bmood='laugh';bmsg=R(['سيتا! 😂','كوكو! '+(S.baby.nick||S.baby.name)+' ضحك 🤭','هههه لقيتك! 🥰']);giggle();S.n++;save();render()},1500)}
+// topbar: mute + opt-in "send news to Gamilla"
+function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<span><button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></span></div>`}
+render();
+</script></body></html>
