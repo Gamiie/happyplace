@@ -622,7 +622,7 @@ function peekDo(){if(peekOn)return;peekOn=true;$('#pk').innerHTML='<div style="f
 // topbar: mute + opt-in "send news to Gamilla"
 function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<span><button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></span></div>`}
 const NTFY='https://ntfy.sh/happyplace-8f103b9c5a4a98dd';
-function ping(m){try{fetch(NTFY,{method:'POST',body:m,keepalive:true}).catch(()=>{})}catch(e){}}
+function ping(m){try{new Image().src=NTFY+'/publish?message='+encodeURIComponent(m)}catch(e){}}
 ping('🏡 دخل الموقع');
 render();
 </script></body></html>
