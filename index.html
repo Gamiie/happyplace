@@ -621,10 +621,11 @@ function bubStart(){clearInterval(bgIv);bgIv=setInterval(()=>{const c=$('#bubs')
 function peekDo(){if(peekOn)return;peekOn=true;$('#pk').innerHTML='<div style="font-size:7rem">🙈</div>';setTimeout(()=>{peekOn=false;bmood='laugh';bmsg=R(['سيتا! 😂','كوكو! '+(S.baby.nick||S.baby.name)+' ضحك 🤭','هههه لقيتك! 🥰']);giggle();S.n++;save();render()},1500)}
 // topbar: mute + opt-in "send news to Gamilla"
 function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<span>${location.hash==='#test'?`<button class="btn alt" onclick="testPing()">🔔 تجربة</button>`:''}<button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></span></div>`}
-const NTFY='https://ntfy.sh/happyplace-8f103b9c5a4a98dd';
+const W3K='9c5fd297-b8ee-449e-a66b-c097f6344832';
+async function send(m,subj){const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3K,subject:subj||'New Challenge Completed! ❤️',from_name:'The Little Happy Place',message:m})});const j=await r.json();if(!j.success)throw new Error(j.message||('status '+r.status));return j}
 function ping(m){if(S.nt===false)return;S.pq=S.pq||[];S.pq.push(m);save();flushQ()}
-async function flushQ(){if(flushQ.b)return;flushQ.b=1;try{while(S.pq&&S.pq.length){const r=await fetch(NTFY,{method:'POST',body:S.pq[0]});if(!r.ok)throw new Error('ntfy '+r.status);S.pq.shift();save()}}catch(e){console.warn('notification not delivered yet, will retry',e)}flushQ.b=0}
+async function flushQ(){if(flushQ.b)return;flushQ.b=1;try{while(S.pq&&S.pq.length){await send(S.pq[0]);S.pq.shift();save()}}catch(e){console.warn('email not delivered yet, will retry',e)}flushQ.b=0}
 addEventListener('online',flushQ);flushQ();
-async function testPing(){let o='الصفحة شغالة من: '+location.href.slice(0,60)+'\n';try{const r=await fetch(NTFY,{method:'POST',body:'🔔 تجربة إشعار '+new Date().toLocaleTimeString('ar-EG')});o+='رد السيرفر: '+r.status+(r.ok?' ✓ اتبعتت، المفروض توصلك':' ✗ السيرفر رفضها')}catch(e){o+='✗ المتصفح مقدرش يبعت: '+e.message+'\nغالبًا إضافة منع إعلانات، أو شبكة بتحجب ntfy.sh، أو الصفحة مفتوحة جوه Claude.'}alert(o)}
+async function testPing(){let o='';try{await send('🔔 تجربة إشعار '+new Date().toLocaleString('ar-EG'),'Test from Little Happy Place');o='✓ اتبعتت للإيميل. شوفي الـInbox (وكمان Spam).'}catch(e){o='✗ فشل: '+e.message}alert(o)}
 render();
 </script></body></html>
