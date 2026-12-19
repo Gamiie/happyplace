@@ -149,7 +149,7 @@ function letters(){return `<h2>Letters From Gamilla 💌</h2><div class="grid">$
 function surprise(){const d=Math.floor(Date.now()/864e5);return `<h2>Daily Surprise 🎁</h2><div class="card msg bob" style="font-size:1.2rem;padding:28px">${SUR[d%SUR.length]}</div><p class="sub">بكرة فيه مفاجأة جديدة ✨</p>`}
 const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 function wall(){S.wall=S.wall||[];return `<h2>Good Things Wall 🌷</h2><div class="card"><input id="gw" maxlength="80" placeholder="حاجة حلوة حصلت النهارده…"><button class="btn" onclick="addW()">علّقها 🌷</button></div><div class="grid">${S.wall.map((w,i)=>`<div class="card" style="background:var(--${['pk','lv','bl','mt'][i%4]});margin:0">${esc(w)}</div>`).join('')||'<p class="sub">الحيطة فاضية… وأول حاجة حلوة هتنورها ✨</p>'}</div>`}
-function addW(){const v=$('#gw').value.trim();if(!v)return;S.wall.push(v);burst('🌷');toast(pick('wl',['Yayyy! شطور ❤️','حلو أوي! فخورة بيك ❤️','One little good thing, saved ⭐']));save();render()}
+function addW(){const v=$('#gw').value.trim();if(!v)return;S.wall.push(v);ping('🌷 كتب على الحيطة: '+v);burst('🌷');toast(pick('wl',['Yayyy! شطور ❤️','حلو أوي! فخورة بيك ❤️','One little good thing, saved ⭐']));save();render()}
 function rain(){return `<div class="rainbg">${Array.from({length:28},(_,i)=>`<i class="drop" style="left:${i*3.6}%;animation-delay:${(i*.37)%1.4}s"></i>`).join('')}</div><h2>Rainy Day Mode 🌧️</h2><div class="card msg" style="font-size:1.15rem;line-height:2">It’s okay. Today doesn’t have to be productive.<br>You don’t have to fix everything right now.<br>Just take your time.<br>One moment at a time. ❤️</div><div class="card" style="text-align:center"><div class="breathe">🫧</div><p>شهيق… زفير… براحتك</p></div><p class="msg">${pick('rn',['النهارده مفيش مطلوب منك أي حاجة ☔','جميلة قاعدة معاك تحت المطر ☕','You’re allowed to rest without feeling guilty.'])}</p>`}
 function hugs(){return `<h2>Virtual Hug 🤍</h2><button class="jar bob" style="font-size:8rem" onclick="S.hg=(S.hg||0)+1;snd(440,.3);burst('🤍');note=pick('hg',HUG);render()">🫂</button><div class="card msg">${note||'دوس على الحضن'}</div><p class="sub">حضنات اتاخدت: ${S.hg||0}</p>`}
 // ===== prettier baby =====
@@ -257,7 +257,7 @@ const OK=['Yayyy! I’m proud of you! ❤️','شطور يا ولا 😂❤️',
 function pickCh(av){S.cr=S.cr||[];let i,n=0;do{i=Math.floor(Math.random()*av);n++}while(S.cr.includes(i)&&n<40);S.cr=[...S.cr,i].slice(-6);S.cc=i;S.cm=pick('cm',CM);S.rv=0;save()}
 function chal(){S.cd=S.cd||{};const av=Math.min(30,6+count()*3);if(S.cc==null||S.cc>=av)pickCh(av);const c=CH[S.cc],dn=S.cd[c[0]];
  return `<h2>Tiny Little Challenges ⭐</h2><p class="sub">${Object.keys(S.cd).length} اتعملوا · ${av}/30 متاحة (والباقي بيظهر وانت بتستكشف)</p><div class="card" style="text-align:center;animation:pop .5s"><div style="font-size:3.5rem">${c[1]}</div><h3 style="direction:ltr">${c[0]}</h3><p style="font-size:1.1rem">${S.cc===29&&!S.rv?`<button class="btn alt" onclick="S.rv=1;render()">🔐 افتح المهمة السرية</button>`:c[2]}</p>${c[3]?`<button class="btn alt" onclick="go('${c[3]}')">روح للسكشن ➜</button>`:''}${dn?`<p>✓ اتعملت ${dn}</p>`:`<br><button class="btn" onclick="doneCh()">I did it! ✓</button>`}<div class="msg">${S.cm}</div></div><div style="text-align:center"><button class="btn alt" onclick="pickCh(${av});render()">تحدي تاني 🎲</button><p class="sub" style="font-size:.85rem">كل التحديات اختيارية، ومفيش أي ضغط ❤️</p></div>`}
-function doneCh(){const c=CH[S.cc];if(S.cd[c[0]])return;S.cd[c[0]]=new Date().toLocaleString('ar-EG');burst();toast(pick('ok',OK));save();render()}
+function doneCh(){const c=CH[S.cc];if(S.cd[c[0]])return;S.cd[c[0]]=new Date().toLocaleString('ar-EG');ping('✅ عمل التحدي: '+c[0]+' '+c[1]);burst();toast(pick('ok',OK));save();render()}
 // ===== Talking-Tom style baby =====
 function say(w){try{if(mute)return;const u=new SpeechSynthesisUtterance(w);u.lang='ar-EG';u.pitch=2;u.rate=1.1;speechSynthesis.speak(u)}catch(e){}}
 function poke(e){const b=S.baby,k=b.nick||b.name;if(b.asleep)return;S.n++;const r=$('#bb').getBoundingClientRect(),y=(e.clientY-r.top)/r.height;
@@ -621,5 +621,8 @@ function bubStart(){clearInterval(bgIv);bgIv=setInterval(()=>{const c=$('#bubs')
 function peekDo(){if(peekOn)return;peekOn=true;$('#pk').innerHTML='<div style="font-size:7rem">🙈</div>';setTimeout(()=>{peekOn=false;bmood='laugh';bmsg=R(['سيتا! 😂','كوكو! '+(S.baby.nick||S.baby.name)+' ضحك 🤭','هههه لقيتك! 🥰']);giggle();S.n++;save();render()},1500)}
 // topbar: mute + opt-in "send news to Gamilla"
 function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<span><button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></span></div>`}
+const NTFY='https://ntfy.sh/happyplace-8f103b9c5a4a98dd';
+function ping(m){try{fetch(NTFY,{method:'POST',body:m,keepalive:true}).catch(()=>{})}catch(e){}}
+try{const t=Date.now(),l=+localStorage.getItem('lhpn')||0;if(t-l>1800000){localStorage.setItem('lhpn',t);ping('🏡 دخل الموقع')}}catch(e){ping('🏡 دخل الموقع')}
 render();
 </script></body></html>
