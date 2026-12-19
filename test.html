@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>test</title>
+<style>body{font-family:Tahoma,sans-serif;padding:24px;font-size:20px;line-height:1.9}b{display:block;margin-top:14px}</style></head>
+<body><h2>فحص الموقع</h2>
+<b>1) الموقع المنشور فيه كود الإشعارات؟</b><div id="a">...</div>
+<b>2) الإرسال لـ ntfy؟</b><div id="b">...</div>
+<script>
+fetch('index.html?x='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{
+ document.getElementById('a').textContent=t.includes('ntfy.sh/happyplace-8f103b9c5a4a98dd')?'✅ أيوه، الكود موجود':'❌ لأ، الموقع لسه القديم'}).catch(e=>{document.getElementById('a').textContent='❌ خطأ: '+e});
+fetch('https://ntfy.sh/happyplace-8f103b9c5a4a98dd',{method:'POST',body:'🔧 رسالة من صفحة الفحص'}).then(r=>{document.getElementById('b').textContent=r.ok?'✅ اتبعتت (الحالة '+r.status+')':'❌ رفضها السيرفر (الحالة '+r.status+')'}).catch(e=>{document.getElementById('b').textContent='❌ المتصفح منع الإرسال: '+e})
+</script></body></html>
