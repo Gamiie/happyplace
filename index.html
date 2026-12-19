@@ -623,6 +623,6 @@ function peekDo(){if(peekOn)return;peekOn=true;$('#pk').innerHTML='<div style="f
 function topbar(){return `<div class="top">${view==='home'?'<span></span>':`<button class="btn alt" onclick="go('home')">🏠 Home</button>`}<span><button class="btn alt" onclick="mute=!mute;try{localStorage.setItem('lhpm',mute?'1':'0')}catch(e){}render()">${mute?'🔇':'🔊'}</button></span></div>`}
 const NTFY='https://ntfy.sh/happyplace-8f103b9c5a4a98dd';
 function ping(m){try{fetch(NTFY,{method:'POST',body:m,keepalive:true}).catch(()=>{})}catch(e){}}
-try{const t=Date.now(),l=+localStorage.getItem('lhpn')||0;if(t-l>1800000){localStorage.setItem('lhpn',t);ping('🏡 دخل الموقع')}}catch(e){ping('🏡 دخل الموقع')}
+ping('🏡 دخل الموقع');
 render();
 </script></body></html>
